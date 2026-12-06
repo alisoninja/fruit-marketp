@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:59:54.540Z",
+  "updatedAt": "2026-12-06T13:03:50.060Z",
   "news": {
     "鳳梨": [],
     "芒果": [],
@@ -28,24 +28,32 @@
         "tag": "market"
       }
     ],
-    "釋迦": [],
+    "釋迦": [
+      {
+        "title": "大陸新增台灣釋迦果園輸陸名單 農業部：未接獲通知 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNG00Y0gwZWE5bHJPbl9FVy1GbjhZZDdZRmc2NVZPN3NNOGYwVF9tR1FrRm1TUUtPY3JTSDg1YmRBc1AtMVp2Mmc1WUNsNVppU0FJeExKeVRNT1k3RkhJMERGUkNuYVhnX21pRm5R?oc=5",
+        "source": "中時新聞網",
+        "date": "2026-12-02",
+        "tag": "policy"
+      }
+    ],
     "龍眼": [],
     "番石榴": [],
     "檸檬": [],
     "高麗菜": [],
     "番茄": [
       {
+        "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - 台灣好新聞",
+        "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQWHdCQXFwR29LNkxaSEFfR2xqdFVmRVZYa0tORUNWWjRjeS0yTjVadW94YXZsMUV5bUlqU3RxcmcyT2NaOUNuUDdNaVBuaEVQSmZIS0c0LVNiekN1SXU4RTB6VnNYdVVjM045MjRYenNsLUlkdm52WnIwREtZQjFDRVc3aFE4RXIwUkZ2bGVSOUx4TnJBWmZzR2tSMk9VSWFBQzFXQWpsQTd3emd5SjJtM1hwak52TGNwbEEzaldLUTV0Yl9HYXJVTC1hY2xhRXNvX0xRajRyU1VpNHJYdW4tMmg5Yklfa3kwalNaRHZxV2xSMnRkeE5qbmJuVldYSHZFYzF6blltZ2p0cjJOSVRUT1IzamUxengtX2lOcjZaQ3BzLV9KUWVMU1NXSmRSeUM5MWhsY0RqUUI5OFNpSjVsamdCQWw0M3BrOWZWOXh6ZWdjbkNEd0xORjlSVFVwV29IbFlseGYtWVR1UXdPWFpYYjdvODFCUzFqQTBicnp3TmJmVDJId19MOWxpeFg?oc=5",
+        "source": "台灣好新聞",
+        "date": "2026-11-24",
+        "tag": "market"
+      },
+      {
         "title": "楊梅黑柿番茄進入盛產期農會辦推廣活動行銷在地農產| 中華日報 - LINE TODAY",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13d2R0ak1fblNBSldWSEkzdld2a2NJQWpmdXRUbDNtd25JdTUtczM5VlRqZVRXend4Njc1d3F4ODBicUFNelBsSFpKOERwSmpmWWMycVdB?oc=5",
         "source": "LINE TODAY",
         "date": "2026-11-25",
-        "tag": "market"
-      },
-      {
-        "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - 蕃新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xR3ZOcE5uRVZIV00zQUpwQzBWVEpFZTBsVlUzcV82N2UwN25rYW85bzAybTd0aXBEQ2dBYjBFQ1VnUGlrMWdSLTF4d1Yxd0lKdWc?oc=5",
-        "source": "蕃新聞",
-        "date": "2026-11-24",
         "tag": "market"
       },
       {
