@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:01:48.034Z",
+  "updatedAt": "2026-12-08T07:31:17.227Z",
   "news": {
     "鳳梨": [],
     "芒果": [],
@@ -19,7 +19,15 @@
     "草莓": [],
     "西瓜": [],
     "柳橙": [],
-    "文旦": [],
+    "文旦": [
+      {
+        "title": "花蓮伴手禮新秀！《文旦復興》以瑞穗文旦打造青柚燒、柚見花蓮薯 - 群眾觀點",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xazBQTGJYQlRBc0ZaMXA4cEZCWXNmbUNOTzVpYUhnSkNHTG9EYmpBRWJxQ1VvU1lWMUtOb2tvRHlTWFJmSlN0ZA?oc=5",
+        "source": "群眾觀點",
+        "date": "2026-11-25",
+        "tag": "market"
+      }
+    ],
     "釋迦": [],
     "龍眼": [],
     "番石榴": [],
