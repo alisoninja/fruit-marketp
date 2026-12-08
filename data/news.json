@@ -1,18 +1,10 @@
 {
-  "updatedAt": "2026-12-08T09:34:51.966Z",
+  "updatedAt": "2026-12-08T12:55:43.566Z",
   "news": {
     "鳳梨": [],
     "芒果": [],
     "荔枝": [],
-    "香蕉": [
-      {
-        "title": "台灣種最多的果樹不是芒果香蕉！3.6萬公頃全是「這1種」， 答案很多人想不到 - 風傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SRFVVSzN4a0NhQkZoLVJXUk5FWWpJVzN4VnF1UFVWZDBFUFJJaEFhZHZBZng5aVdkNnpiOW9QT3BqTENXZDFoZHVjamVyRUp5?oc=5",
-        "source": "風傳媒",
-        "date": "2026-11-10",
-        "tag": "market"
-      }
-    ],
+    "香蕉": [],
     "木瓜": [],
     "葡萄": [],
     "蓮霧": [],
@@ -28,7 +20,15 @@
         "tag": "market"
       }
     ],
-    "釋迦": [],
+    "釋迦": [
+      {
+        "title": "大陸新增台灣釋迦果園輸陸名單 農業部：未接獲通知 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNG00Y0gwZWE5bHJPbl9FVy1GbjhZZDdZRmc2NVZPN3NNOGYwVF9tR1FrRm1TUUtPY3JTSDg1YmRBc1AtMVp2Mmc1WUNsNVppU0FJeExKeVRNT1k3RkhJMERGUkNuYVhnX21pRm5R?oc=5",
+        "source": "中時新聞網",
+        "date": "2026-12-02",
+        "tag": "policy"
+      }
+    ],
     "龍眼": [],
     "番石榴": [],
     "檸檬": [],
