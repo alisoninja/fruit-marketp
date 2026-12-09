@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:39:52.378Z",
+  "updatedAt": "2026-12-09T22:08:38.038Z",
   "news": {
     "鳳梨": [],
     "芒果": [],
@@ -14,7 +14,15 @@
       }
     ],
     "木瓜": [],
-    "葡萄": [],
+    "葡萄": [
+      {
+        "title": "雞蛋批發價飆52元創新高！農業部：不會缺蛋、不考慮進口 - Yahoo新聞",
+        "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOWHItNlVqZVk0N25xRVVmQlhjS21adFJ6dG41clktVF93bWR5UmdLeG52S0NYQkhDRHRlcUVGU2hsVkZ3N0tsX1lrUDFJOXR3c1BDN2QxZVlBNlcyU1pUNUpyRDAtNVBCQzRKeWVEYnhEVWt5MUlraHdidmxrdjIzSmJqMi1KZXBHMW1vdlJ0Wm9BbzJPbTVmaVNhWlFYNS1nTkNER0ZqRlpzY2Fldm9iYWlBNUJINEhHcklUTUVuMGdDMmZVLWNmZWROaVE3M2lYOEsxaWJFd3pYemVlQy0wS21XOVFpaWVramhtd3dvTEMxRTJDNFEzd1NLb1VONnBnd2EwODB1R3FYNlJZUW1oMjhMWGVzMmRIZWN5SDM3Ql81YmNxRk9jLTJmZFpOVUZCUkNXNG9kdVRXLUp4MnRoblU5UHFWbWcxNG5POElYalVmLXV3VEhnQXFoZEE4NjlBRVE?oc=5",
+        "source": "Yahoo新聞",
+        "date": "2026-12-08",
+        "tag": "policy"
+      }
+    ],
     "蓮霧": [],
     "草莓": [],
     "西瓜": [],
@@ -42,13 +50,6 @@
         "source": "華視新聞網",
         "date": "2026-12-02",
         "tag": "policy"
-      },
-      {
-        "title": "選後禮包北京增加釋迦輸陸名單- 兩岸新聞- 旺報 - 中時新聞網",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92Yzd4eWVzdDJLUDN1OWZELVdUUFNueTdmWEdGSktXcXJhbWZPV3JvOWVNOHdIRDRScHI5Ti1oQkhkeGIzUGlhQndybkN6c0tfNk5EeHJXOHoybllXNWNQWEsxSTl4WFhwYzBZ?oc=5",
-        "source": "中時新聞網",
-        "date": "2026-12-02",
-        "tag": "market"
       }
     ],
     "龍眼": [],
@@ -65,10 +66,10 @@
     ],
     "番茄": [
       {
-        "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - 蕃新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xR3ZOcE5uRVZIV00zQUpwQzBWVEpFZTBsVlUzcV82N2UwN25rYW85bzAybTd0aXBEQ2dBYjBFQ1VnUGlrMWdSLTF4d1Yxd0lKdWc?oc=5",
-        "source": "蕃新聞",
-        "date": "2026-11-25",
+        "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - Yahoo新聞",
+        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQWHJQWlI2Y3BYZXBTUDN4MVE4ekRnQVBTQnh3UjJVeTVObVozcXlzaUV5R3liQXEzZlAwT3B0NU5GZ3RENXNuaHhKZi12TWVRZldzelFDajhmMTdUQzB0eDJMQ1BrRUZld0lyd2RIemNmSlVIX3FHUkZ2N3l1QVA4aUJneU1TS1RVTW9PRkZhLWxCQnRJV2w0UXdudWdQY2wzLXlobURoXzM2cm5OUmc2c3RIbVFwUXdJTzhkektwY0JiU3loYnVjS0FHUUxTOTdWaDVwYTlUNXVvUHh2TTB1OGFpc2RNd18yRHVPZk5OXy1zbVpFb21lV1BXaDRncEhURzlFTURlVXIzUk9BdWpCcmZXb2xFb1g1MUNZa194S1IzT041REhYQXlqUmNRNzgyLVpZaThJcXh3YWVjdWYzcWFUVmhNbkl5QlZ1bllfUl9rTHhWY3RrWElTNVBKbFNLM1RPNUtvRTZidHBJZ0dmMXhQYXh6aWtzUFVKOHRuY2Z3dDZP?oc=5",
+        "source": "Yahoo新聞",
+        "date": "2026-11-24",
         "tag": "market"
       },
       {
