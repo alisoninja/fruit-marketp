@@ -1,36 +1,27 @@
 {
-  "updatedAt": "2026-12-10T06:04:43.988Z",
+  "updatedAt": "2026-12-10T10:03:48.677Z",
   "news": {
     "鳳梨": [],
     "芒果": [],
     "荔枝": [],
-    "香蕉": [
-      {
-        "title": "台灣種最多的果樹不是芒果香蕉！3.6萬公頃全是「這1種」， 答案很多人想不到 - 風傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SRFVVSzN4a0NhQkZoLVJXUk5FWWpJVzN4VnF1UFVWZDBFUFJJaEFhZHZBZng5aVdkNnpiOW9QT3BqTENXZDFoZHVjamVyRUp5?oc=5",
-        "source": "風傳媒",
-        "date": "2026-11-10",
-        "tag": "market"
-      }
-    ],
+    "香蕉": [],
     "木瓜": [],
-    "葡萄": [
-      {
-        "title": "雞蛋批發價飆52元創新高！農業部：不會缺蛋、不考慮進口 - Yahoo新聞",
-        "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOWHItNlVqZVk0N25xRVVmQlhjS21adFJ6dG41clktVF93bWR5UmdLeG52S0NYQkhDRHRlcUVGU2hsVkZ3N0tsX1lrUDFJOXR3c1BDN2QxZVlBNlcyU1pUNUpyRDAtNVBCQzRKeWVEYnhEVWt5MUlraHdidmxrdjIzSmJqMi1KZXBHMW1vdlJ0Wm9BbzJPbTVmaVNhWlFYNS1nTkNER0ZqRlpzY2Fldm9iYWlBNUJINEhHcklUTUVuMGdDMmZVLWNmZWROaVE3M2lYOEsxaWJFd3pYemVlQy0wS21XOVFpaWVramhtd3dvTEMxRTJDNFEzd1NLb1VONnBnd2EwODB1R3FYNlJZUW1oMjhMWGVzMmRIZWN5SDM3Ql81YmNxRk9jLTJmZFpOVUZCUkNXNG9kdVRXLUp4MnRoblU5UHFWbWcxNG5POElYalVmLXV3VEhnQXFoZEE4NjlBRVE?oc=5",
-        "source": "Yahoo新聞",
-        "date": "2026-12-08",
-        "tag": "policy"
-      }
-    ],
+    "葡萄": [],
     "蓮霧": [],
     "草莓": [],
     "西瓜": [],
     "柳橙": [
       {
-        "title": "雲林縣政府推動柳成功進入新加坡最大的連鎖超市 創造穩定且多元的外銷收益 - 蕃新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01c3J5NGMwZUFyY0FqTVFIQXp0ZW1UQVVTOW90TmliM3BOdzhIMW4zOHRQc3BhQlFfekV6YXBVUFlPZHlsTU5VWGVWaTc4ejJaeEE?oc=5",
-        "source": "蕃新聞",
+        "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - 墨新聞-MORE News",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DMGplU3BBU3NBUE1ReWZvd0Y5aDR2VE0tVmZjUUwtZ2pSYWFmOUNKSlllZVMyQnRxRjFoUHBQakIyQQ?oc=5",
+        "source": "墨新聞-MORE News",
+        "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
+        "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1naU5xREhEdkNsSHBMT0YxdFlnUnpZWTRzWllCTDNUclZFODVwUE0xQktyZ0NlSkxGMFRnbVZrb0NqUXU2VUdJTEpESU9uZm41ZEhnVklUOEtRRnlFY0pVWXJYZFFnN3d6cFllNmJB?oc=5",
+        "source": "中時新聞網",
         "date": "2026-12-10",
         "tag": "market"
       }
@@ -49,13 +40,6 @@
         "title": "大陸新增台灣釋迦果園輸陸名單 農業部：未接獲通知 - 中時新聞網",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNG00Y0gwZWE5bHJPbl9FVy1GbjhZZDdZRmc2NVZPN3NNOGYwVF9tR1FrRm1TUUtPY3JTSDg1YmRBc1AtMVp2Mmc1WUNsNVppU0FJeExKeVRNT1k3RkhJMERGUkNuYVhnX21pRm5R?oc=5",
         "source": "中時新聞網",
-        "date": "2026-12-02",
-        "tag": "policy"
-      },
-      {
-        "title": "全在台東！中國開放台灣釋迦果園輸入農業部：未獲通知- 政治 - 華視新聞網",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XVk5pN01BV3c1ME0tMHRFRTNjbmlnY1FQWjA4YWNtVnk3bXNud2xyR05LZHlXWDVFbG5sQXpzNVRKRGlJSnIwZkI2Q1c5SmJVTTAtZ25BanFKek5uVG1xOWRSMXMtRkRFUERZMUFEalZLZw?oc=5",
-        "source": "華視新聞網",
         "date": "2026-12-02",
         "tag": "policy"
       }
