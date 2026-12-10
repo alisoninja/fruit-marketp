@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:08:38.038Z",
+  "updatedAt": "2026-12-10T03:50:43.465Z",
   "news": {
     "鳳梨": [],
     "芒果": [],
@@ -26,7 +26,15 @@
     "蓮霧": [],
     "草莓": [],
     "西瓜": [],
-    "柳橙": [],
+    "柳橙": [
+      {
+        "title": "雲林縣政府推動柳成功進入新加坡最大的連鎖超市 創造穩定且多元的外銷收益 - 蕃新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01c3J5NGMwZUFyY0FqTVFIQXp0ZW1UQVVTOW90TmliM3BOdzhIMW4zOHRQc3BhQlFfekV6YXBVUFlPZHlsTU5VWGVWaTc4ejJaeEE?oc=5",
+        "source": "蕃新聞",
+        "date": "2026-12-10",
+        "tag": "market"
+      }
+    ],
     "文旦": [
       {
         "title": "花蓮伴手禮新秀！《文旦復興》以瑞穗文旦打造青柚燒、柚見花蓮薯 - 群眾觀點",
@@ -57,14 +65,21 @@
     "檸檬": [],
     "高麗菜": [
       {
-        "title": "買高麗菜習慣先掂重量？農業部破解迷思教你2招挑出新鮮好菜- 生活新聞 - PChome Online 新聞",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGpOU2hQeThDZnltdDVtb1NfTllfeHVxZEwtQkIxbjFHc1NPV2hfamJEbFZXdWZHR2kyWE9OaXg0OTVvMlJqSmxNMGRRWEh2cFF3eHdCN253dnMtdFlRRVl5b1J1Vy03UjI4NnAwTWloUTdMSi1tQzdXUjNSSVBPdDliTnNRRnB5?oc=5",
-        "source": "PChome Online 新聞",
-        "date": "2026-12-05",
-        "tag": "policy"
+        "title": "高麗菜崩盤！產地價一顆5元菜農收入慘不忍睹∣官方網站新聞詳情∣花蓮新聞快報地方社區生活訊息大小事一手掌握 - 今日花蓮NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05RG02Y0l4QURWUHBfaXZNVVJmRzNwYU1RbGQwOGZRX29JY2JYdzNNRlFzYS0tSDNmb24wVGp6ei1XYm9nR254WUtLVFExbEROd3A3NUk4RHhPdw?oc=5",
+        "source": "今日花蓮NEWS",
+        "date": "2025-03-07",
+        "tag": "market"
       }
     ],
     "番茄": [
+      {
+        "title": "楊梅黑柿番茄推廣活動 持續智慧農業及各項農業輔導提升產業價值 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNbDlyV21pS0VNZy1KQ3ROY1l4SVZ5Y2dINk1sdWtLTnRKZ1loTllqVmhXRTdISzdQd0ItVkVUR01fbExHNl9GNW1BQzFXbHhta0pVZEhDa2lrTUd0dDI4MVl6bmgxVnV1eVhnanhzUTBFYnBid3NDeHRjZDFjTTlwMktHbHMyNklVcVM3R3N1b3ZVdjU1RWRVaGp6cnQxVVppSWEzWVJmaWtxUEJtTTM5cUdYVDlnWnM1aW81NWFEeF8zRWtoNEJpTFN0WjV3UHdIWGVCM1BUZkhJZEg4TmNWamo3Vy1oOGc2U0VJQXZFbldoTnpKSGlzTUg3YU1MdTZnWElNbEgtZVJ3WGI1SWN6cUo0Ry1MMTVOTExsMFdtdlRqUUhtaDZaSzQxUVpaMFJRVW5yZEt6N0hFdS0wNDBrenl3Y2swc0owVjEtUDVVVFVETEkxUmNTX1hSWnd5SXhpTy1JMjdwVGw1MHVydno0UkxsVWFqZkhWOEdHSDd6VUxlR0ROa3hHXzZiYm5PUWhrcWdwOUhoOUpOMHZjLU8zRWpMWi0?oc=5",
+        "source": "LIFE 生活網",
+        "date": "2026-11-24",
+        "tag": "market"
+      },
       {
         "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - Yahoo新聞",
         "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQWHJQWlI2Y3BYZXBTUDN4MVE4ekRnQVBTQnh3UjJVeTVObVozcXlzaUV5R3liQXEzZlAwT3B0NU5GZ3RENXNuaHhKZi12TWVRZldzelFDajhmMTdUQzB0eDJMQ1BrRUZld0lyd2RIemNmSlVIX3FHUkZ2N3l1QVA4aUJneU1TS1RVTW9PRkZhLWxCQnRJV2w0UXdudWdQY2wzLXlobURoXzM2cm5OUmc2c3RIbVFwUXdJTzhkektwY0JiU3loYnVjS0FHUUxTOTdWaDVwYTlUNXVvUHh2TTB1OGFpc2RNd18yRHVPZk5OXy1zbVpFb21lV1BXaDRncEhURzlFTURlVXIzUk9BdWpCcmZXb2xFb1g1MUNZa194S1IzT041REhYQXlqUmNRNzgyLVpZaThJcXh3YWVjdWYzcWFUVmhNbkl5QlZ1bllfUl9rTHhWY3RrWElTNVBKbFNLM1RPNUtvRTZidHBJZ0dmMXhQYXh6aWtzUFVKOHRuY2Z3dDZP?oc=5",
@@ -77,13 +92,6 @@
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13d2R0ak1fblNBSldWSEkzdld2a2NJQWpmdXRUbDNtd25JdTUtczM5VlRqZVRXend4Njc1d3F4ODBicUFNelBsSFpKOERwSmpmWWMycVdB?oc=5",
         "source": "LINE TODAY",
         "date": "2026-11-25",
-        "tag": "market"
-      },
-      {
-        "title": "楊梅黑柿番茄推廣活動 持續智慧農業及各項農業輔導提升產業價值 - LIFE 生活網",
-        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNbDlyV21pS0VNZy1KQ3ROY1l4SVZ5Y2dINk1sdWtLTnRKZ1loTllqVmhXRTdISzdQd0ItVkVUR01fbExHNl9GNW1BQzFXbHhta0pVZEhDa2lrTUd0dDI4MVl6bmgxVnV1eVhnanhzUTBFYnBid3NDeHRjZDFjTTlwMktHbHMyNklVcVM3R3N1b3ZVdjU1RWRVaGp6cnQxVVppSWEzWVJmaWtxUEJtTTM5cUdYVDlnWnM1aW81NWFEeF8zRWtoNEJpTFN0WjV3UHdIWGVCM1BUZkhJZEg4TmNWamo3Vy1oOGc2U0VJQXZFbldoTnpKSGlzTUg3YU1MdTZnWElNbEgtZVJ3WGI1SWN6cUo0Ry1MMTVOTExsMFdtdlRqUUhtaDZaSzQxUVpaMFJRVW5yZEt6N0hFdS0wNDBrenl3Y2swc0owVjEtUDVVVFVETEkxUmNTX1hSWnd5SXhpTy1JMjdwVGw1MHVydno0UkxsVWFqZkhWOEdHSDd6VUxlR0ROa3hHXzZiYm5PUWhrcWdwOUhoOUpOMHZjLU8zRWpMWi0?oc=5",
-        "source": "LIFE 生活網",
-        "date": "2026-11-24",
         "tag": "market"
       }
     ],
