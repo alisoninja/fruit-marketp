@@ -1,18 +1,10 @@
 {
-  "updatedAt": "2026-12-10T23:47:02.728Z",
+  "updatedAt": "2026-12-11T06:18:04.358Z",
   "news": {
     "鳳梨": [],
     "芒果": [],
     "荔枝": [],
-    "香蕉": [
-      {
-        "title": "台灣種最多的果樹不是芒果香蕉！3.6萬公頃全是「這1種」， 答案很多人想不到 - 風傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SRFVVSzN4a0NhQkZoLVJXUk5FWWpJVzN4VnF1UFVWZDBFUFJJaEFhZHZBZng5aVdkNnpiOW9QT3BqTENXZDFoZHVjamVyRUp5?oc=5",
-        "source": "風傳媒",
-        "date": "2026-11-10",
-        "tag": "market"
-      }
-    ],
+    "香蕉": [],
     "木瓜": [],
     "葡萄": [],
     "蓮霧": [],
@@ -24,6 +16,13 @@
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DMGplU3BBU3NBUE1ReWZvd0Y5aDR2VE0tVmZjUUwtZ2pSYWFmOUNKSlllZVMyQnRxRjFoUHBQakIyQQ?oc=5",
         "source": "墨新聞-MORE News",
         "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
+        "title": "雲林柳丁睽違10多年再闖國際！18公噸直送新加坡最大連鎖超市 - 鉅聞天下",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzUm9UUXBjWDRMdjZNM05FMGlRc3pac2pYOXdIcl9ydWpxRUxxQVhyWXZ1aURuNkNvYmJRUmx4aW1lNXVGc01JYUk5RmV0eWJVMmpBMnZ4MGJZYXVfRFE?oc=5",
+        "source": "鉅聞天下",
+        "date": "2026-12-11",
         "tag": "market"
       },
       {
@@ -53,7 +52,15 @@
       }
     ],
     "龍眼": [],
-    "番石榴": [],
+    "番石榴": [
+      {
+        "title": "茶葉、番石榴等322項農產品 301關稅調查仍享豁免 - UDN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OcENZVVJxcU9Xc3owWkljRjVGMlAwQnB6NTJlNDI3UTU4bVd5YWlxc0NFVktwVzBVUklsVFRxRDRkdTJGZnNyTkFxUVNtQTly0gFWQVVfeXFMTldza0xtc3pWTVBwN2JHY1ZTTFEzYTBKQXEyQVQ2TXNlRzNIVV85QzViNUV6M1lRN0xWZnh6aEppa2hVYTJlNHdJY0xTcmNiSFRyVThmUnc?oc=5",
+        "source": "UDN",
+        "date": "2026-11-26",
+        "tag": "policy"
+      }
+    ],
     "檸檬": [],
     "高麗菜": [
       {
