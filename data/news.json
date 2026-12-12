@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:13:44.152Z",
+  "updatedAt": "2026-12-12T06:16:21.800Z",
   "news": {
     "鳳梨": [],
     "芒果": [],
@@ -33,7 +33,15 @@
         "tag": "market"
       }
     ],
-    "文旦": [],
+    "文旦": [
+      {
+        "title": "花蓮伴手禮新秀！《文旦復興》以瑞穗文旦打造青柚燒、柚見花蓮薯 - 群眾觀點",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xazBQTGJYQlRBc0ZaMXA4cEZCWXNmbUNOTzVpYUhnSkNHTG9EYmpBRWJxQ1VvU1lWMUtOb2tvRHlTWFJmSlN0ZA?oc=5",
+        "source": "群眾觀點",
+        "date": "2026-11-25",
+        "tag": "market"
+      }
+    ],
     "釋迦": [
       {
         "title": "中國選後增台灣釋迦輸入名單 綠盼勿再政治封殺、養套殺 - UDN",
@@ -72,16 +80,16 @@
     ],
     "番茄": [
       {
-        "title": "楊梅黑柿番茄推廣活動 持續智慧農業及各項農業輔導提升產業價值 - LIFE 生活網",
-        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNbDlyV21pS0VNZy1KQ3ROY1l4SVZ5Y2dINk1sdWtLTnRKZ1loTllqVmhXRTdISzdQd0ItVkVUR01fbExHNl9GNW1BQzFXbHhta0pVZEhDa2lrTUd0dDI4MVl6bmgxVnV1eVhnanhzUTBFYnBid3NDeHRjZDFjTTlwMktHbHMyNklVcVM3R3N1b3ZVdjU1RWRVaGp6cnQxVVppSWEzWVJmaWtxUEJtTTM5cUdYVDlnWnM1aW81NWFEeF8zRWtoNEJpTFN0WjV3UHdIWGVCM1BUZkhJZEg4TmNWamo3Vy1oOGc2U0VJQXZFbldoTnpKSGlzTUg3YU1MdTZnWElNbEgtZVJ3WGI1SWN6cUo0Ry1MMTVOTExsMFdtdlRqUUhtaDZaSzQxUVpaMFJRVW5yZEt6N0hFdS0wNDBrenl3Y2swc0owVjEtUDVVVFVETEkxUmNTX1hSWnd5SXhpTy1JMjdwVGw1MHVydno0UkxsVWFqZkhWOEdHSDd6VUxlR0ROa3hHXzZiYm5PUWhrcWdwOUhoOUpOMHZjLU8zRWpMWi0?oc=5",
-        "source": "LIFE 生活網",
+        "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - Yahoo新聞",
+        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQWHJQWlI2Y3BYZXBTUDN4MVE4ekRnQVBTQnh3UjJVeTVObVozcXlzaUV5R3liQXEzZlAwT3B0NU5GZ3RENXNuaHhKZi12TWVRZldzelFDajhmMTdUQzB0eDJMQ1BrRUZld0lyd2RIemNmSlVIX3FHUkZ2N3l1QVA4aUJneU1TS1RVTW9PRkZhLWxCQnRJV2w0UXdudWdQY2wzLXlobURoXzM2cm5OUmc2c3RIbVFwUXdJTzhkektwY0JiU3loYnVjS0FHUUxTOTdWaDVwYTlUNXVvUHh2TTB1OGFpc2RNd18yRHVPZk5OXy1zbVpFb21lV1BXaDRncEhURzlFTURlVXIzUk9BdWpCcmZXb2xFb1g1MUNZa194S1IzT041REhYQXlqUmNRNzgyLVpZaThJcXh3YWVjdWYzcWFUVmhNbkl5QlZ1bllfUl9rTHhWY3RrWElTNVBKbFNLM1RPNUtvRTZidHBJZ0dmMXhQYXh6aWtzUFVKOHRuY2Z3dDZP?oc=5",
+        "source": "Yahoo新聞",
         "date": "2026-11-24",
         "tag": "market"
       },
       {
-        "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - Yahoo新聞",
-        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQWHJQWlI2Y3BYZXBTUDN4MVE4ekRnQVBTQnh3UjJVeTVObVozcXlzaUV5R3liQXEzZlAwT3B0NU5GZ3RENXNuaHhKZi12TWVRZldzelFDajhmMTdUQzB0eDJMQ1BrRUZld0lyd2RIemNmSlVIX3FHUkZ2N3l1QVA4aUJneU1TS1RVTW9PRkZhLWxCQnRJV2w0UXdudWdQY2wzLXlobURoXzM2cm5OUmc2c3RIbVFwUXdJTzhkektwY0JiU3loYnVjS0FHUUxTOTdWaDVwYTlUNXVvUHh2TTB1OGFpc2RNd18yRHVPZk5OXy1zbVpFb21lV1BXaDRncEhURzlFTURlVXIzUk9BdWpCcmZXb2xFb1g1MUNZa194S1IzT041REhYQXlqUmNRNzgyLVpZaThJcXh3YWVjdWYzcWFUVmhNbkl5QlZ1bllfUl9rTHhWY3RrWElTNVBKbFNLM1RPNUtvRTZidHBJZ0dmMXhQYXh6aWtzUFVKOHRuY2Z3dDZP?oc=5",
-        "source": "Yahoo新聞",
+        "title": "楊梅黑柿番茄推廣活動 持續智慧農業及各項農業輔導提升產業價值 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNbDlyV21pS0VNZy1KQ3ROY1l4SVZ5Y2dINk1sdWtLTnRKZ1loTllqVmhXRTdISzdQd0ItVkVUR01fbExHNl9GNW1BQzFXbHhta0pVZEhDa2lrTUd0dDI4MVl6bmgxVnV1eVhnanhzUTBFYnBid3NDeHRjZDFjTTlwMktHbHMyNklVcVM3R3N1b3ZVdjU1RWRVaGp6cnQxVVppSWEzWVJmaWtxUEJtTTM5cUdYVDlnWnM1aW81NWFEeF8zRWtoNEJpTFN0WjV3UHdIWGVCM1BUZkhJZEg4TmNWamo3Vy1oOGc2U0VJQXZFbldoTnpKSGlzTUg3YU1MdTZnWElNbEgtZVJ3WGI1SWN6cUo0Ry1MMTVOTExsMFdtdlRqUUhtaDZaSzQxUVpaMFJRVW5yZEt6N0hFdS0wNDBrenl3Y2swc0owVjEtUDVVVFVETEkxUmNTX1hSWnd5SXhpTy1JMjdwVGw1MHVydno0UkxsVWFqZkhWOEdHSDd6VUxlR0ROa3hHXzZiYm5PUWhrcWdwOUhoOUpOMHZjLU8zRWpMWi0?oc=5",
+        "source": "LIFE 生活網",
         "date": "2026-11-24",
         "tag": "market"
       }
