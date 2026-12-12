@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:26:10.343Z",
+  "updatedAt": "2026-12-12T16:34:50.732Z",
   "news": {
     "鳳梨": [],
     "芒果": [],
@@ -12,9 +12,23 @@
     "西瓜": [],
     "柳橙": [
       {
+        "title": "柳橙之鄉飄果香！中寮第16屆柳橙節熱鬧登場 - 崛起新傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3Q3oyV3g2SThCbVE5UGZQdUE4dGJVOWp3Vm5uMms1SFFySkt3YlFybmt2d0c4dU04XzEzMnJMOE51ZWo5Q1E5YVFibjlXVkNGalVOUw?oc=5",
+        "source": "崛起新傳媒",
+        "date": "2026-12-12",
+        "tag": "market"
+      },
+      {
         "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - 墨新聞-MORE News",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DMGplU3BBU3NBUE1ReWZvd0Y5aDR2VE0tVmZjUUwtZ2pSYWFmOUNKSlllZVMyQnRxRjFoUHBQakIyQQ?oc=5",
         "source": "墨新聞-MORE News",
+        "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
+        "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 工商時報",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qV0lLX1hnbDVUTTA0STFvZ2x2aHBUSXN0UTVTMGg1N3NTOFZTRlNUUlJldjNkVXBISV9aV1pPendQak05VXl1SGVHR0NEdlNNU0pEMFpDbDB2Q0FhaFpZ?oc=5",
+        "source": "工商時報",
         "date": "2026-12-10",
         "tag": "market"
       },
@@ -23,13 +37,6 @@
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzUm9UUXBjWDRMdjZNM05FMGlRc3pac2pYOXdIcl9ydWpxRUxxQVhyWXZ1aURuNkNvYmJRUmx4aW1lNXVGc01JYUk5RmV0eWJVMmpBMnZ4MGJZYXVfRFE?oc=5",
         "source": "鉅聞天下",
         "date": "2026-12-11",
-        "tag": "market"
-      },
-      {
-        "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 工商時報",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qV0lLX1hnbDVUTTA0STFvZ2x2aHBUSXN0UTVTMGg1N3NTOFZTRlNUUlJldjNkVXBISV9aV1pPendQak05VXl1SGVHR0NEdlNNU0pEMFpDbDB2Q0FhaFpZ?oc=5",
-        "source": "工商時報",
-        "date": "2026-12-10",
         "tag": "market"
       }
     ],
