@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:51:44.446Z",
+  "updatedAt": "2026-12-13T22:40:12.076Z",
   "news": {
     "鳳梨": [
       {
@@ -100,13 +100,6 @@
     "檸檬": [],
     "高麗菜": [
       {
-        "title": "年底進入蛋荒潮？價格飆漲？農業部回應了 - 鏡週刊Mirror Media",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40MjFqSDJqSVN0VS1zdWZZeFF2RzhYQlFxRGZIcXJMRWpzOE5GenBLWTlncWtjU0pib3FvYXpINGx2QTZSaF9rNi1ybXhHd3BPQUF0Zk5yLXFNVDds?oc=5",
-        "source": "鏡週刊Mirror Media",
-        "date": "2026-12-13",
-        "tag": "policy"
-      },
-      {
         "title": "高麗菜崩盤！產地價一顆5元菜農收入慘不忍睹∣官方網站新聞詳情∣花蓮新聞快報地方社區生活訊息大小事一手掌握 - 今日花蓮NEWS",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05RG02Y0l4QURWUHBfaXZNVVJmRzNwYU1RbGQwOGZRX29JY2JYdzNNRlFzYS0tSDNmb24wVGp6ei1XYm9nR254WUtLVFExbEROd3A3NUk4RHhPdw?oc=5",
         "source": "今日花蓮NEWS",
@@ -114,7 +107,22 @@
         "tag": "market"
       }
     ],
-    "番茄": [],
+    "番茄": [
+      {
+        "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - 台灣新聞雲報",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14NjNVV21QengtMjgtMUtwZzUwbVpvQ3QxanRuSmpka2JKeXl2WnhVQzNhYXgyei13ODBlRFBoZWliMWV3SGc?oc=5",
+        "source": "台灣新聞雲報",
+        "date": "2026-11-24",
+        "tag": "market"
+      },
+      {
+        "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - Yahoo新聞",
+        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQWHJQWlI2Y3BYZXBTUDN4MVE4ekRnQVBTQnh3UjJVeTVObVozcXlzaUV5R3liQXEzZlAwT3B0NU5GZ3RENXNuaHhKZi12TWVRZldzelFDajhmMTdUQzB0eDJMQ1BrRUZld0lyd2RIemNmSlVIX3FHUkZ2N3l1QVA4aUJneU1TS1RVTW9PRkZhLWxCQnRJV2w0UXdudWdQY2wzLXlobURoXzM2cm5OUmc2c3RIbVFwUXdJTzhkektwY0JiU3loYnVjS0FHUUxTOTdWaDVwYTlUNXVvUHh2TTB1OGFpc2RNd18yRHVPZk5OXy1zbVpFb21lV1BXaDRncEhURzlFTURlVXIzUk9BdWpCcmZXb2xFb1g1MUNZa194S1IzT041REhYQXlqUmNRNzgyLVpZaThJcXh3YWVjdWYzcWFUVmhNbkl5QlZ1bllfUl9rTHhWY3RrWElTNVBKbFNLM1RPNUtvRTZidHBJZ0dmMXhQYXh6aWtzUFVKOHRuY2Z3dDZP?oc=5",
+        "source": "Yahoo新聞",
+        "date": "2026-11-24",
+        "tag": "market"
+      }
+    ],
     "花椰菜": [],
     "地瓜": [
       {
@@ -134,7 +142,15 @@
     "大蒜": [],
     "玉米": [],
     "南瓜": [],
-    "苦瓜": [],
+    "苦瓜": [
+      {
+        "title": "大樹苦瓜節熱鬧登場！「苦瓜超人」首亮相 千人共享苦瓜雞湯飄香 - 蕃新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oT3R0UEFQRk9WaldZb2FUQVNhV01Nc0xuYlNEdXh5aGVJaXdlbjZKck14WHVxOGtxVzlRTUZINFpKSFBOQ0NwNnI5ZDJscHJwWkE?oc=5",
+        "source": "蕃新聞",
+        "date": "2026-11-29",
+        "tag": "market"
+      }
+    ],
     "蔥": []
   }
 }
