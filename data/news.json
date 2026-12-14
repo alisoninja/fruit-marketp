@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T09:45:08.592Z",
+  "updatedAt": "2026-12-14T12:04:46.568Z",
   "news": {
     "鳳梨": [
       {
@@ -20,6 +20,13 @@
     "西瓜": [],
     "柳橙": [
       {
+        "title": "柳橙之鄉飄果香！中寮第16屆柳橙節熱鬧登場 - 崛起新傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3Q3oyV3g2SThCbVE5UGZQdUE4dGJVOWp3Vm5uMms1SFFySkt3YlFybmt2d0c4dU04XzEzMnJMOE51ZWo5Q1E5YVFibjlXVkNGalVOUw?oc=5",
+        "source": "崛起新傳媒",
+        "date": "2026-12-12",
+        "tag": "market"
+      },
+      {
         "title": "柳丁也能當棒球！古坑嘉年華熱鬧登場 採果闖關玩出農村新魅力 - 元丰傳媒",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rZVA0X1gwZXhMVnVzc1NJVnNMUGQ3NllJUFpzVHZsMXhqRFlldmo4VnhVNEhfdXg0REVTZ2Y3SFI4MXQ4Z1BPNFZEbk5QazVfaUFmdkVYWWFLdzN4UnlZRzREWFczZVBf?oc=5",
         "source": "元丰傳媒",
@@ -38,13 +45,6 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMFVTNHByU3FhUDlUeEFkSXc2WEhHYkVmampPU0RLdXpsc2V3c1I3RmQtTkhoT2t5aEpXejJlRS1QSmpXX0pacEtsbDNEUGEyeHVsYjVta1dvdjZZakJzdzZ2SUFHOGFsZFdfSlB4ckZqOXg1WUE?oc=5",
         "source": "LINE TODAY",
         "date": "2026-12-12",
-        "tag": "market"
-      },
-      {
-        "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - LIFE 生活網",
-        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQbFQtUzdETkdQWEJjS3UwVDM3M2FTYXp3YmNzZGRNVlFObXZmTXlzRXFCcUMtWGJIb3Zfc1dianZCS2M5VDU2OXJiM29HMXA4aVRST3dndlhudmptSU9WYjh2TXB0eFNjdEZRRXNzQWtUVTdMNTBhY0VKc0JjeFRTSk9DX2gxYmszaS1HUWRGazd3NkN0LUJISDFSLTdnQVhuaU83a3RDOVN3bFRyWTF1U013TmxqLTdWdG5manRudklBcU9yZnFMZTZiQTlHTTJJMW5XQkZCWUp3OTh2eHpRNE52MnNTOVRYc3B1ZjR0elhQT2U4NmotX0tOeWxUWm9ITHl4a3NLSUJwb1ZuMF9PbmRSb0xxZ2d5LXBtQWlETFE2Z09mQmJzMG96NXBmcUlfMWktLUVHVjQ5M1JQRUZDUHVaSlk5NlFvVGpyWGY2WQ?oc=5",
-        "source": "LIFE 生活網",
-        "date": "2026-12-10",
         "tag": "market"
       }
     ],
@@ -109,16 +109,16 @@
     ],
     "番茄": [
       {
-        "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - 台灣新聞雲報",
-        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14NjNVV21QengtMjgtMUtwZzUwbVpvQ3QxanRuSmpka2JKeXl2WnhVQzNhYXgyei13ODBlRFBoZWliMWV3SGc?oc=5",
-        "source": "台灣新聞雲報",
+        "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - 台灣好新聞",
+        "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQWHdCQXFwR29LNkxaSEFfR2xqdFVmRVZYa0tORUNWWjRjeS0yTjVadW94YXZsMUV5bUlqU3RxcmcyT2NaOUNuUDdNaVBuaEVQSmZIS0c0LVNiekN1SXU4RTB6VnNYdVVjM045MjRYenNsLUlkdm52WnIwREtZQjFDRVc3aFE4RXIwUkZ2bGVSOUx4TnJBWmZzR2tSMk9VSWFBQzFXQWpsQTd3emd5SjJtM1hwak52TGNwbEEzaldLUTV0Yl9HYXJVTC1hY2xhRXNvX0xRajRyU1VpNHJYdW4tMmg5Yklfa3kwalNaRHZxV2xSMnRkeE5qbmJuVldYSHZFYzF6blltZ2p0cjJOSVRUT1IzamUxengtX2lOcjZaQ3BzLV9KUWVMU1NXSmRSeUM5MWhsY0RqUUI5OFNpSjVsamdCQWw0M3BrOWZWOXh6ZWdjbkNEd0xORjlSVFVwV29IbFlseGYtWVR1UXdPWFpYYjdvODFCUzFqQTBicnp3TmJmVDJId19MOWxpeFg?oc=5",
+        "source": "台灣好新聞",
         "date": "2026-11-24",
         "tag": "market"
       },
       {
-        "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - Yahoo新聞",
-        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQWHJQWlI2Y3BYZXBTUDN4MVE4ekRnQVBTQnh3UjJVeTVObVozcXlzaUV5R3liQXEzZlAwT3B0NU5GZ3RENXNuaHhKZi12TWVRZldzelFDajhmMTdUQzB0eDJMQ1BrRUZld0lyd2RIemNmSlVIX3FHUkZ2N3l1QVA4aUJneU1TS1RVTW9PRkZhLWxCQnRJV2w0UXdudWdQY2wzLXlobURoXzM2cm5OUmc2c3RIbVFwUXdJTzhkektwY0JiU3loYnVjS0FHUUxTOTdWaDVwYTlUNXVvUHh2TTB1OGFpc2RNd18yRHVPZk5OXy1zbVpFb21lV1BXaDRncEhURzlFTURlVXIzUk9BdWpCcmZXb2xFb1g1MUNZa194S1IzT041REhYQXlqUmNRNzgyLVpZaThJcXh3YWVjdWYzcWFUVmhNbkl5QlZ1bllfUl9rTHhWY3RrWElTNVBKbFNLM1RPNUtvRTZidHBJZ0dmMXhQYXh6aWtzUFVKOHRuY2Z3dDZP?oc=5",
-        "source": "Yahoo新聞",
+        "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - 台灣新聞雲報",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14NjNVV21QengtMjgtMUtwZzUwbVpvQ3QxanRuSmpka2JKeXl2WnhVQzNhYXgyei13ODBlRFBoZWliMWV3SGc?oc=5",
+        "source": "台灣新聞雲報",
         "date": "2026-11-24",
         "tag": "market"
       }
@@ -142,15 +142,7 @@
     "大蒜": [],
     "玉米": [],
     "南瓜": [],
-    "苦瓜": [
-      {
-        "title": "大樹苦瓜節熱鬧登場！「苦瓜超人」首亮相 千人共享苦瓜雞湯飄香 - 蕃新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oT3R0UEFQRk9WaldZb2FUQVNhV01Nc0xuYlNEdXh5aGVJaXdlbjZKck14WHVxOGtxVzlRTUZINFpKSFBOQ0NwNnI5ZDJscHJwWkE?oc=5",
-        "source": "蕃新聞",
-        "date": "2026-11-29",
-        "tag": "market"
-      }
-    ],
+    "苦瓜": [],
     "蔥": []
   }
 }
