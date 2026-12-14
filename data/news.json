@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:04:46.568Z",
+  "updatedAt": "2026-12-14T16:55:44.742Z",
   "news": {
     "鳳梨": [
       {
@@ -14,7 +14,15 @@
     "荔枝": [],
     "香蕉": [],
     "木瓜": [],
-    "葡萄": [],
+    "葡萄": [
+      {
+        "title": "雞蛋批發價飆52元創新高！農業部：不會缺蛋、不考慮進口 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yaS1SRWp6YV9oNDN1aUpObEo2ZzVsTHloaDJZRkpOS09TOWJpUjNHd2x6S3lJME9YdmN2M2J5MjJBNXpDWU1TZjFkZ3dheVI4Z0p3MkNaek9oSHgzZDNPQ1h3b0oydlNQNGZqWFp3?oc=5",
+        "source": "中時新聞網",
+        "date": "2026-12-08",
+        "tag": "policy"
+      }
+    ],
     "蓮霧": [],
     "草莓": [],
     "西瓜": [],
@@ -34,17 +42,17 @@
         "tag": "market"
       },
       {
-        "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 工商時報",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qV0lLX1hnbDVUTTA0STFvZ2x2aHBUSXN0UTVTMGg1N3NTOFZTRlNUUlJldjNkVXBISV9aV1pPendQak05VXl1SGVHR0NEdlNNU0pEMFpDbDB2Q0FhaFpZ?oc=5",
-        "source": "工商時報",
-        "date": "2026-12-10",
-        "tag": "market"
-      },
-      {
         "title": "新化果菜市場歡慶四週年！ 黃偉哲邀民眾支持在地農業 | 台灣好新聞 - LINE TODAY",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMFVTNHByU3FhUDlUeEFkSXc2WEhHYkVmampPU0RLdXpsc2V3c1I3RmQtTkhoT2t5aEpXejJlRS1QSmpXX0pacEtsbDNEUGEyeHVsYjVta1dvdjZZakJzdzZ2SUFHOGFsZFdfSlB4ckZqOXg1WUE?oc=5",
         "source": "LINE TODAY",
         "date": "2026-12-12",
+        "tag": "market"
+      },
+      {
+        "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1naU5xREhEdkNsSHBMT0YxdFlnUnpZWTRzWllCTDNUclZFODVwUE0xQktyZ0NlSkxGMFRnbVZrb0NqUXU2VUdJTEpESU9uZm41ZEhnVklUOEtRRnlFY0pVWXJYZFFnN3d6cFllNmJB?oc=5",
+        "source": "中時新聞網",
+        "date": "2026-12-10",
         "tag": "market"
       }
     ],
@@ -73,9 +81,9 @@
         "tag": "policy"
       },
       {
-        "title": "中國選後增台灣釋迦輸入名單 綠盼勿再政治封殺、養套殺 - UDN",
+        "title": "中國選後增台灣釋迦輸入名單 綠盼勿再政治封殺、養套殺 - udn",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4QkgycFlQb2c4WmE1bXFxc2ZaNEJmWkIyaU1uUXNDa3RQN3VfQ0NPX3B1SmxraHc3OTFjc1RtcmtvUnZyd3Q4Ym5DbWJaalA20gFWQVVfeXFMTmEtSXVCVG01Qm5zYkpBSF9XVlRZOWk0NlJybjVzWVVkQ3hxUmtWdk81OC13bjNiajJLWWVjYVYyTFJYQ0x6bFFITi1ZWnpzRnZ4bHB5NXc?oc=5",
-        "source": "UDN",
+        "source": "udn",
         "date": "2026-12-02",
         "tag": "market"
       },
@@ -90,9 +98,9 @@
     "龍眼": [],
     "番石榴": [
       {
-        "title": "茶葉、番石榴等322項農產品 301關稅調查仍享豁免 - UDN",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OcENZVVJxcU9Xc3owWkljRjVGMlAwQnB6NTJlNDI3UTU4bVd5YWlxc0NFVktwVzBVUklsVFRxRDRkdTJGZnNyTkFxUVNtQTly0gFWQVVfeXFMTldza0xtc3pWTVBwN2JHY1ZTTFEzYTBKQXEyQVQ2TXNlRzNIVV85QzViNUV6M1lRN0xWZnh6aEppa2hVYTJlNHdJY0xTcmNiSFRyVThmUnc?oc=5",
-        "source": "UDN",
+        "title": "茶葉、番石榴等322項農產品301關稅調查仍享豁免| 政治 | 要聞 - udn",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OcENZVVJxcU9Xc3owWkljRjVGMlAwQnB6NTJlNDI3UTU4bVd5YWlxc0NFVktwVzBVUklsVFRxRDRkdTJGZnNyTkFxUVNtQTly?oc=5",
+        "source": "udn",
         "date": "2026-11-26",
         "tag": "policy"
       }
@@ -143,6 +151,14 @@
     "玉米": [],
     "南瓜": [],
     "苦瓜": [],
-    "蔥": []
+    "蔥": [
+      {
+        "title": "批發價52元創蛋荒後新高！明起凍漲 農業部：估1月中回穩 - Yahoo新聞",
+        "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOVWxsbXM2YmFqU0NkVkFZM3lfYnh0QTdSZkxwVjRUTWQ0engyZ1NNX2o3dUR6YWZDd2FnaTlUSjZ0dlZ4ZE9IY1RjQV9xT0k3YkpEMU9YVjRXOGhGZ2dmVWgzOFJhdF9WYV9rMWpiSFVaUE5BNG5ZZExoSFFNOWp3YTFNaVlza3NSMDRWMFoyOXBCNEZFMXlJem5MWmpoRTFiRXZWUGM3c19yU2FITzhIN1IyWUliX050M05td2xqdHNPMnJfWlFQaDc0TndzakRkZVdlOTFaeTFsZmdmdUlFNy0tWWxrVWt2SGxfT3BWTVMxeC1ScTBkeGN6eUZZSnZCNEJJMGFtUm1yOElTOVdpRFp1T3N2UWVTOThIeGFoT0NyMGNXaDRUUzBiZkZJZ1BrT3J1cEpuRG1vUkhXT0ExOElKdVZiWXItZ2RUU0VSVVpsbjVqanRtUVNRd1R0LVBjeGU4?oc=5",
+        "source": "Yahoo新聞",
+        "date": "2026-12-13",
+        "tag": "policy"
+      }
+    ]
   }
 }
