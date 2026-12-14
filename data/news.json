@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:03:49.104Z",
+  "updatedAt": "2026-12-14T09:45:08.592Z",
   "news": {
     "鳳梨": [
       {
@@ -20,13 +20,6 @@
     "西瓜": [],
     "柳橙": [
       {
-        "title": "柳橙之鄉飄果香！中寮第16屆柳橙節熱鬧登場 - 崛起新傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3Q3oyV3g2SThCbVE5UGZQdUE4dGJVOWp3Vm5uMms1SFFySkt3YlFybmt2d0c4dU04XzEzMnJMOE51ZWo5Q1E5YVFibjlXVkNGalVOUw?oc=5",
-        "source": "崛起新傳媒",
-        "date": "2026-12-12",
-        "tag": "market"
-      },
-      {
         "title": "柳丁也能當棒球！古坑嘉年華熱鬧登場 採果闖關玩出農村新魅力 - 元丰傳媒",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rZVA0X1gwZXhMVnVzc1NJVnNMUGQ3NllJUFpzVHZsMXhqRFlldmo4VnhVNEhfdXg0REVTZ2Y3SFI4MXQ4Z1BPNFZEbk5QazVfaUFmdkVYWWFLdzN4UnlZRzREWFczZVBf?oc=5",
         "source": "元丰傳媒",
@@ -38,6 +31,13 @@
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qV0lLX1hnbDVUTTA0STFvZ2x2aHBUSXN0UTVTMGg1N3NTOFZTRlNUUlJldjNkVXBISV9aV1pPendQak05VXl1SGVHR0NEdlNNU0pEMFpDbDB2Q0FhaFpZ?oc=5",
         "source": "工商時報",
         "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
+        "title": "新化果菜市場歡慶四週年！ 黃偉哲邀民眾支持在地農業 | 台灣好新聞 - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMFVTNHByU3FhUDlUeEFkSXc2WEhHYkVmampPU0RLdXpsc2V3c1I3RmQtTkhoT2t5aEpXejJlRS1QSmpXX0pacEtsbDNEUGEyeHVsYjVta1dvdjZZakJzdzZ2SUFHOGFsZFdfSlB4ckZqOXg1WUE?oc=5",
+        "source": "LINE TODAY",
+        "date": "2026-12-12",
         "tag": "market"
       },
       {
@@ -142,7 +142,15 @@
     "大蒜": [],
     "玉米": [],
     "南瓜": [],
-    "苦瓜": [],
+    "苦瓜": [
+      {
+        "title": "大樹苦瓜節熱鬧登場！「苦瓜超人」首亮相 千人共享苦瓜雞湯飄香 - 蕃新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oT3R0UEFQRk9WaldZb2FUQVNhV01Nc0xuYlNEdXh5aGVJaXdlbjZKck14WHVxOGtxVzlRTUZINFpKSFBOQ0NwNnI5ZDJscHJwWkE?oc=5",
+        "source": "蕃新聞",
+        "date": "2026-11-29",
+        "tag": "market"
+      }
+    ],
     "蔥": []
   }
 }
