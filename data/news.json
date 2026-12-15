@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:26:51.058Z",
+  "updatedAt": "2026-12-15T15:51:04.416Z",
   "news": {
     "鳳梨": [
       {
@@ -74,13 +74,6 @@
     ],
     "釋迦": [
       {
-        "title": "蛋價停漲！批發價維持52元 農業部：明年1月中旬後可望回穩 - 知新聞",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NSTR1WEV5bWZ0RmNDRnA4Vmx5cFJmUE16cnc2Umc1LWhnLXNqLWJqVS1PZERxRHRBRDl6NC1LTDhYdVo4U3JqN05sbW1tNGV6anBiNHR3UWRnV0pqaVdXVzRBVHQtNXFLWlBDWUNYNA?oc=5",
-        "source": "知新聞",
-        "date": "2026-12-13",
-        "tag": "policy"
-      },
-      {
         "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - 蕃新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0bFBxdVcwMWw1bkJFc2ZtYmRvZjVfWDdzQnZzdXRPME9vSS1Edk1XX0pmY0c5bHlpZEdGTGJrcXM2S1RfdTZVT1pyOVBNUGtjSWc?oc=5",
         "source": "蕃新聞",
@@ -88,11 +81,11 @@
         "tag": "policy"
       },
       {
-        "title": "中國選後增台灣釋迦輸入名單 綠盼勿再政治封殺、養套殺 - udn",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4QkgycFlQb2c4WmE1bXFxc2ZaNEJmWkIyaU1uUXNDa3RQN3VfQ0NPX3B1SmxraHc3OTFjc1RtcmtvUnZyd3Q4Ym5DbWJaalA20gFWQVVfeXFMTmEtSXVCVG01Qm5zYkpBSF9XVlRZOWk0NlJybjVzWVVkQ3hxUmtWdk81OC13bjNiajJLWWVjYVYyTFJYQ0x6bFFITi1ZWnpzRnZ4bHB5NXc?oc=5",
-        "source": "udn",
-        "date": "2026-12-02",
-        "tag": "market"
+        "title": "蛋價停漲！批發價維持52元 農業部：明年1月中旬後可望回穩 - 知新聞",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NSTR1WEV5bWZ0RmNDRnA4Vmx5cFJmUE16cnc2Umc1LWhnLXNqLWJqVS1PZERxRHRBRDl6NC1LTDhYdVo4U3JqN05sbW1tNGV6anBiNHR3UWRnV0pqaVdXVzRBVHQtNXFLWlBDWUNYNA?oc=5",
+        "source": "知新聞",
+        "date": "2026-12-13",
+        "tag": "policy"
       },
       {
         "title": "大陸新增台灣釋迦果園輸陸名單 農業部：未接獲通知 - 中時新聞網",
@@ -100,6 +93,13 @@
         "source": "中時新聞網",
         "date": "2026-12-02",
         "tag": "policy"
+      },
+      {
+        "title": "中國選後增台灣釋迦輸入名單 綠盼勿再政治封殺、養套殺 - UDN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4QkgycFlQb2c4WmE1bXFxc2ZaNEJmWkIyaU1uUXNDa3RQN3VfQ0NPX3B1SmxraHc3OTFjc1RtcmtvUnZyd3Q4Ym5DbWJaalA20gFWQVVfeXFMTmEtSXVCVG01Qm5zYkpBSF9XVlRZOWk0NlJybjVzWVVkQ3hxUmtWdk81OC13bjNiajJLWWVjYVYyTFJYQ0x6bFFITi1ZWnpzRnZ4bHB5NXc?oc=5",
+        "source": "UDN",
+        "date": "2026-12-02",
+        "tag": "market"
       }
     ],
     "龍眼": [],
