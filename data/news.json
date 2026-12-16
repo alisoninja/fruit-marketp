@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:49:20.803Z",
+  "updatedAt": "2026-12-16T21:28:44.331Z",
   "news": {
     "鳳梨": [
       {
@@ -10,22 +10,30 @@
         "tag": "market"
       },
       {
-        "title": "雞蛋批發價每台斤52元創蛋荒後新高 農業部：明年1月中後有望回穩 - Yahoo新聞",
-        "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxQdGdqZTQ5dEg4WUhTakoySjJXZ0ZoeklWb0EwWkJIb3p6X0dNMGxSbjRlbFVjNERHTjJZNlJSQ3Jod3E4ZlNIZDI0VVljbVppNG5SYWo1Tzdzd1dpTG1pdldobVMyZG9yV0I5djRMdjBlVzZMY1M3M0xBZGhVZ2NUQWhpcHR0eDJ2LVpicS1qTkZDLVJvZm1jcXRDN29SbmxBZnJRTFFMUnQwRDhXSU90eVRUUTZlWVJfQTVjNUNvU01mTHhvY3lrYXpWaE1SVWlkZmtwdmlkUnlULWYzeDFIenJ0NDFkbnFRNUdmVGFCT3UzQXY1cTRQX0tvSzlMNGZDTnFnTTktc2REaDNPZ2RqeFlwLTltQl95SFZzM3J5NXhJaDcyLWdmOHJzdHVMRTlIS2RKdHJ3NVIzWm1XRThGYXRJdVltNHIxMnNzNktYZXBxTm10U29uUVk3NGxzQ1VaYmlvR19Ud2JBY2dpSXZUbzEzblVWU1I4S3V4dGdHQmFqMlYwZElXNkNTQzBFdTZPM3ZqV0E4eVZ5Z05Ca2c?oc=5",
-        "source": "Yahoo新聞",
-        "date": "2026-12-14",
-        "tag": "policy"
-      },
-      {
         "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - 蕃新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0bFBxdVcwMWw1bkJFc2ZtYmRvZjVfWDdzQnZzdXRPME9vSS1Edk1XX0pmY0c5bHlpZEdGTGJrcXM2S1RfdTZVT1pyOVBNUGtjSWc?oc=5",
         "source": "蕃新聞",
         "date": "2026-12-13",
         "tag": "policy"
+      },
+      {
+        "title": "批發價52元創蛋荒後新高！明起凍漲 農業部：估1月中回穩 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41V2xDWHNYeDYxNDhaRHZrLWNYcjd5RkZrUUxScDJpeTZwNGpTMXRCRzdpMW5YVDdwWVhTck1VdEVCSkNDNFhDaDJZX2dQZnJzZHZzRk01N3c4RC1vQVh0bUdqUi1SUkM4NFdpUlln?oc=5",
+        "source": "中時新聞網",
+        "date": "2026-12-13",
+        "tag": "policy"
       }
     ],
     "芒果": [],
-    "荔枝": [],
+    "荔枝": [
+      {
+        "title": "台蛋價逼近“蛋荒”高點 當局稱明年1月中有望回穩 - www.hkcna.hk",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WVXZOTklzaVlwT1dvcU43SjJzeV9zLW14UHc1SDNjZnYyR21IMTY5SmpCWnhaYTUzZFNDSnRhU0RqcWZPWnRwQW5BU0lKZzluV05TYThTZ3RBeWFXbTRvdjJfeDNVNU1tY3RpYjlTaw?oc=5",
+        "source": "www.hkcna.hk",
+        "date": "2026-12-14",
+        "tag": "market"
+      }
+    ],
     "香蕉": [],
     "木瓜": [],
     "葡萄": [
@@ -42,9 +50,9 @@
     "西瓜": [],
     "柳橙": [
       {
-        "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 中時新聞網",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1naU5xREhEdkNsSHBMT0YxdFlnUnpZWTRzWllCTDNUclZFODVwUE0xQktyZ0NlSkxGMFRnbVZrb0NqUXU2VUdJTEpESU9uZm41ZEhnVklUOEtRRnlFY0pVWXJYZFFnN3d6cFllNmJB?oc=5",
-        "source": "中時新聞網",
+        "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 工商時報",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qV0lLX1hnbDVUTTA0STFvZ2x2aHBUSXN0UTVTMGg1N3NTOFZTRlNUUlJldjNkVXBISV9aV1pPendQak05VXl1SGVHR0NEdlNNU0pEMFpDbDB2Q0FhaFpZ?oc=5",
+        "source": "工商時報",
         "date": "2026-12-10",
         "tag": "market"
       },
@@ -81,10 +89,10 @@
         "tag": "policy"
       },
       {
-        "title": "雞蛋批發價每台斤52元創蛋荒後新高 農業部：明年1月中後有望回穩 - Yahoo新聞",
-        "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxQdGdqZTQ5dEg4WUhTakoySjJXZ0ZoeklWb0EwWkJIb3p6X0dNMGxSbjRlbFVjNERHTjJZNlJSQ3Jod3E4ZlNIZDI0VVljbVppNG5SYWo1Tzdzd1dpTG1pdldobVMyZG9yV0I5djRMdjBlVzZMY1M3M0xBZGhVZ2NUQWhpcHR0eDJ2LVpicS1qTkZDLVJvZm1jcXRDN29SbmxBZnJRTFFMUnQwRDhXSU90eVRUUTZlWVJfQTVjNUNvU01mTHhvY3lrYXpWaE1SVWlkZmtwdmlkUnlULWYzeDFIenJ0NDFkbnFRNUdmVGFCT3UzQXY1cTRQX0tvSzlMNGZDTnFnTTktc2REaDNPZ2RqeFlwLTltQl95SFZzM3J5NXhJaDcyLWdmOHJzdHVMRTlIS2RKdHJ3NVIzWm1XRThGYXRJdVltNHIxMnNzNktYZXBxTm10U29uUVk3NGxzQ1VaYmlvR19Ud2JBY2dpSXZUbzEzblVWU1I4S3V4dGdHQmFqMlYwZElXNkNTQzBFdTZPM3ZqV0E4eVZ5Z05Ca2c?oc=5",
-        "source": "Yahoo新聞",
-        "date": "2026-12-14",
+        "title": "批發價52元創蛋荒後新高！明起凍漲 農業部：估1月中回穩 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41V2xDWHNYeDYxNDhaRHZrLWNYcjd5RkZrUUxScDJpeTZwNGpTMXRCRzdpMW5YVDdwWVhTck1VdEVCSkNDNFhDaDJZX2dQZnJzZHZzRk01N3c4RC1vQVh0bUdqUi1SUkM4NFdpUlln?oc=5",
+        "source": "中時新聞網",
+        "date": "2026-12-13",
         "tag": "policy"
       },
       {
@@ -107,6 +115,13 @@
     ],
     "檸檬": [],
     "高麗菜": [
+      {
+        "title": "農業部放寬專案農貸規定 估1390人受惠、貸款額度增逾50億 - 自由時報",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vU050SWFsQ2pFX183aFktMTZvTmlXdVUzci12WkFXVkQ3MGdGS1YxZFA1elVXRUUzMmJtbnZ3WDhqQUlwS0x6N05jN0JCbkNtZmY0NVRTREJ4b1JQdWFQclAzei3SAWpBVV95cUxPT3ZkQ0pxTUhNU1hmMmtfTVIyUEFXZ0M0Q3RlcG1FMXVTcnBpMUFHNmQ5N2dLRE5VTS1lY0RBNWhnRWFJX1ZVNnY0NXVtX2h4QlZRQkhBOEVCVUNrVzB5eC01clQ5ZzZxMUt3?oc=5",
+        "source": "自由時報",
+        "date": "2026-12-09",
+        "tag": "policy"
+      },
       {
         "title": "高麗菜崩盤！產地價一顆5元菜農收入慘不忍睹∣官方網站新聞詳情∣花蓮新聞快報地方社區生活訊息大小事一手掌握 - 今日花蓮NEWS",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05RG02Y0l4QURWUHBfaXZNVVJmRzNwYU1RbGQwOGZRX29JY2JYdzNNRlFzYS0tSDNmb24wVGp6ei1XYm9nR254WUtLVFExbEROd3A3NUk4RHhPdw?oc=5",
