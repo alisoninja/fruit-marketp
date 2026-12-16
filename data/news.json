@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-16T09:39:50.824Z",
+  "updatedAt": "2026-12-16T10:52:02.293Z",
   "news": {
     "鳳梨": [
+      {
+        "title": "金鑽鳳梨登上國際連鎖比薩品牌大嘴從截切水果做到年加工4800噸蔬果- 生活新聞 - PChome Online 新聞",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORUFnbkFTQVJSYnljWDhqYnpRczl5eXlNb3VKbl9BVS1nU3kzMExHQk5IdzV2V3ctY0ItRk1HM0lHVk5LUXdJT1RZeWgxbG5BQVRhMmhRWHlxSUlPYkJlXzZ4UjFBeGp1SURzLUtOTGw5VWhLSl9EZ0ctQXc2Q1hLSXhNRjdaclE?oc=5",
+        "source": "PChome Online 新聞",
+        "date": "2026-12-16",
+        "tag": "market"
+      },
       {
         "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - 蕃新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0bFBxdVcwMWw1bkJFc2ZtYmRvZjVfWDdzQnZzdXRPME9vSS1Edk1XX0pmY0c5bHlpZEdGTGJrcXM2S1RfdTZVT1pyOVBNUGtjSWc?oc=5",
@@ -35,16 +42,16 @@
         "tag": "market"
       },
       {
-        "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - LIFE 生活網",
-        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQbFQtUzdETkdQWEJjS3UwVDM3M2FTYXp3YmNzZGRNVlFObXZmTXlzRXFCcUMtWGJIb3Zfc1dianZCS2M5VDU2OXJiM29HMXA4aVRST3dndlhudmptSU9WYjh2TXB0eFNjdEZRRXNzQWtUVTdMNTBhY0VKc0JjeFRTSk9DX2gxYmszaS1HUWRGazd3NkN0LUJISDFSLTdnQVhuaU83a3RDOVN3bFRyWTF1U013TmxqLTdWdG5manRudklBcU9yZnFMZTZiQTlHTTJJMW5XQkZCWUp3OTh2eHpRNE52MnNTOVRYc3B1ZjR0elhQT2U4NmotX0tOeWxUWm9ITHl4a3NLSUJwb1ZuMF9PbmRSb0xxZ2d5LXBtQWlETFE2Z09mQmJzMG96NXBmcUlfMWktLUVHVjQ5M1JQRUZDUHVaSlk5NlFvVGpyWGY2WQ?oc=5",
-        "source": "LIFE 生活網",
+        "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1naU5xREhEdkNsSHBMT0YxdFlnUnpZWTRzWllCTDNUclZFODVwUE0xQktyZ0NlSkxGMFRnbVZrb0NqUXU2VUdJTEpESU9uZm41ZEhnVklUOEtRRnlFY0pVWXJYZFFnN3d6cFllNmJB?oc=5",
+        "source": "中時新聞網",
         "date": "2026-12-10",
         "tag": "market"
       },
       {
-        "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 中時新聞網",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1naU5xREhEdkNsSHBMT0YxdFlnUnpZWTRzWllCTDNUclZFODVwUE0xQktyZ0NlSkxGMFRnbVZrb0NqUXU2VUdJTEpESU9uZm41ZEhnVklUOEtRRnlFY0pVWXJYZFFnN3d6cFllNmJB?oc=5",
-        "source": "中時新聞網",
+        "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQbFQtUzdETkdQWEJjS3UwVDM3M2FTYXp3YmNzZGRNVlFObXZmTXlzRXFCcUMtWGJIb3Zfc1dianZCS2M5VDU2OXJiM29HMXA4aVRST3dndlhudmptSU9WYjh2TXB0eFNjdEZRRXNzQWtUVTdMNTBhY0VKc0JjeFRTSk9DX2gxYmszaS1HUWRGazd3NkN0LUJISDFSLTdnQVhuaU83a3RDOVN3bFRyWTF1U013TmxqLTdWdG5manRudklBcU9yZnFMZTZiQTlHTTJJMW5XQkZCWUp3OTh2eHpRNE52MnNTOVRYc3B1ZjR0elhQT2U4NmotX0tOeWxUWm9ITHl4a3NLSUJwb1ZuMF9PbmRSb0xxZ2d5LXBtQWlETFE2Z09mQmJzMG96NXBmcUlfMWktLUVHVjQ5M1JQRUZDUHVaSlk5NlFvVGpyWGY2WQ?oc=5",
+        "source": "LIFE 生活網",
         "date": "2026-12-10",
         "tag": "market"
       }
@@ -60,13 +67,6 @@
     ],
     "釋迦": [
       {
-        "title": "蛋價停漲！批發價維持52元 農業部：明年1月中旬後可望回穩 - 知新聞",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NSTR1WEV5bWZ0RmNDRnA4Vmx5cFJmUE16cnc2Umc1LWhnLXNqLWJqVS1PZERxRHRBRDl6NC1LTDhYdVo4U3JqN05sbW1tNGV6anBiNHR3UWRnV0pqaVdXVzRBVHQtNXFLWlBDWUNYNA?oc=5",
-        "source": "知新聞",
-        "date": "2026-12-13",
-        "tag": "policy"
-      },
-      {
         "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - 蕃新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0bFBxdVcwMWw1bkJFc2ZtYmRvZjVfWDdzQnZzdXRPME9vSS1Edk1XX0pmY0c5bHlpZEdGTGJrcXM2S1RfdTZVT1pyOVBNUGtjSWc?oc=5",
         "source": "蕃新聞",
@@ -74,25 +74,32 @@
         "tag": "policy"
       },
       {
+        "title": "蛋價停漲！批發價維持52元 農業部：明年1月中旬後可望回穩 - 知新聞",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NSTR1WEV5bWZ0RmNDRnA4Vmx5cFJmUE16cnc2Umc1LWhnLXNqLWJqVS1PZERxRHRBRDl6NC1LTDhYdVo4U3JqN05sbW1tNGV6anBiNHR3UWRnV0pqaVdXVzRBVHQtNXFLWlBDWUNYNA?oc=5",
+        "source": "知新聞",
+        "date": "2026-12-13",
+        "tag": "policy"
+      },
+      {
+        "title": "釋迦結合手搖！ 店員「厭世剝籽」 鳳梨釋迦卻遇銷售困境 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYjM0YnotbUFtUjhmbXJfZk8yaUE2dTZrS2ZYSjRzVXJDaFZfTlRPeW5RWnA1LUR2YmROaU5ERW5JQlRRbTNacEZWcE5YY2ozYzZZRUNSa185Vk5VLWpQX1hZYXNuT3hEZDVRUlBPWDExR1M1TFhkampCNWMwSGNjS3ppbHFETndBV0lyT3pUWFo0SVFkQjVGcFdWdF85dEF0WUdCdDhzeTE3dG4xZzVET0ljdjlqYzlpeEhjeE9oRjFVNXAwVVUzTDRSLUp1NEJWX1YzVlBTWUlBQnBXLTJ2U0tUa3hTdFBkNmFMX0EwTTRCaGtVRlhhVXpuRU9mN1M4MGxxV1gzbU50SmRIOEw1SnF2MnJRaU0wTTN0cEEtd2hCc1RlSlY3bXEzTmVYaV9EckNVc1VTSkZsTzZCem9QVUJVUjJqOFR1bWdrRlVpc05tXzQ?oc=5",
+        "source": "LIFE 生活網",
+        "date": "2026-12-14",
+        "tag": "market"
+      },
+      {
         "title": "中國選後增台灣釋迦輸入名單 綠盼勿再政治封殺、養套殺 - udn",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4QkgycFlQb2c4WmE1bXFxc2ZaNEJmWkIyaU1uUXNDa3RQN3VfQ0NPX3B1SmxraHc3OTFjc1RtcmtvUnZyd3Q4Ym5DbWJaalA20gFWQVVfeXFMTmEtSXVCVG01Qm5zYkpBSF9XVlRZOWk0NlJybjVzWVVkQ3hxUmtWdk81OC13bjNiajJLWWVjYVYyTFJYQ0x6bFFITi1ZWnpzRnZ4bHB5NXc?oc=5",
         "source": "udn",
         "date": "2026-12-02",
         "tag": "market"
-      },
-      {
-        "title": "大陸新增台灣釋迦果園輸陸名單 農業部：未接獲通知 - 中時新聞網",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNG00Y0gwZWE5bHJPbl9FVy1GbjhZZDdZRmc2NVZPN3NNOGYwVF9tR1FrRm1TUUtPY3JTSDg1YmRBc1AtMVp2Mmc1WUNsNVppU0FJeExKeVRNT1k3RkhJMERGUkNuYVhnX21pRm5R?oc=5",
-        "source": "中時新聞網",
-        "date": "2026-12-02",
-        "tag": "policy"
       }
     ],
     "龍眼": [],
     "番石榴": [
       {
-        "title": "茶葉、番石榴等322項農產品301關稅調查仍享豁免| 政治 | 要聞 - UDN",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OcENZVVJxcU9Xc3owWkljRjVGMlAwQnB6NTJlNDI3UTU4bVd5YWlxc0NFVktwVzBVUklsVFRxRDRkdTJGZnNyTkFxUVNtQTly?oc=5",
+        "title": "茶葉、番石榴等322項農產品 301關稅調查仍享豁免 - UDN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OcENZVVJxcU9Xc3owWkljRjVGMlAwQnB6NTJlNDI3UTU4bVd5YWlxc0NFVktwVzBVUklsVFRxRDRkdTJGZnNyTkFxUVNtQTly0gFWQVVfeXFMTldza0xtc3pWTVBwN2JHY1ZTTFEzYTBKQXEyQVQ2TXNlRzNIVV85QzViNUV6M1lRN0xWZnh6aEppa2hVYTJlNHdJY0xTcmNiSFRyVThmUnc?oc=5",
         "source": "UDN",
         "date": "2026-11-26",
         "tag": "policy"
