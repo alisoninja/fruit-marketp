@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:06:44.947Z",
+  "updatedAt": "2026-12-16T17:49:20.803Z",
   "news": {
     "鳳梨": [
       {
@@ -8,6 +8,13 @@
         "source": "PChome Online 新聞",
         "date": "2026-12-16",
         "tag": "market"
+      },
+      {
+        "title": "雞蛋批發價每台斤52元創蛋荒後新高 農業部：明年1月中後有望回穩 - Yahoo新聞",
+        "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxQdGdqZTQ5dEg4WUhTakoySjJXZ0ZoeklWb0EwWkJIb3p6X0dNMGxSbjRlbFVjNERHTjJZNlJSQ3Jod3E4ZlNIZDI0VVljbVppNG5SYWo1Tzdzd1dpTG1pdldobVMyZG9yV0I5djRMdjBlVzZMY1M3M0xBZGhVZ2NUQWhpcHR0eDJ2LVpicS1qTkZDLVJvZm1jcXRDN29SbmxBZnJRTFFMUnQwRDhXSU90eVRUUTZlWVJfQTVjNUNvU01mTHhvY3lrYXpWaE1SVWlkZmtwdmlkUnlULWYzeDFIenJ0NDFkbnFRNUdmVGFCT3UzQXY1cTRQX0tvSzlMNGZDTnFnTTktc2REaDNPZ2RqeFlwLTltQl95SFZzM3J5NXhJaDcyLWdmOHJzdHVMRTlIS2RKdHJ3NVIzWm1XRThGYXRJdVltNHIxMnNzNktYZXBxTm10U29uUVk3NGxzQ1VaYmlvR19Ud2JBY2dpSXZUbzEzblVWU1I4S3V4dGdHQmFqMlYwZElXNkNTQzBFdTZPM3ZqV0E4eVZ5Z05Ca2c?oc=5",
+        "source": "Yahoo新聞",
+        "date": "2026-12-14",
+        "tag": "policy"
       },
       {
         "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - 蕃新聞",
@@ -49,7 +56,15 @@
         "tag": "market"
       }
     ],
-    "文旦": [],
+    "文旦": [
+      {
+        "title": "花蓮伴手禮新秀！《文旦復興》以瑞穗文旦打造青柚燒、柚見花蓮薯 - 群眾觀點",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xazBQTGJYQlRBc0ZaMXA4cEZCWXNmbUNOTzVpYUhnSkNHTG9EYmpBRWJxQ1VvU1lWMUtOb2tvRHlTWFJmSlN0ZA?oc=5",
+        "source": "群眾觀點",
+        "date": "2026-11-25",
+        "tag": "market"
+      }
+    ],
     "釋迦": [
       {
         "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - 蕃新聞",
