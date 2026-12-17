@@ -1,46 +1,9 @@
 {
-  "updatedAt": "2026-12-17T08:09:51.769Z",
+  "updatedAt": "2026-12-17T11:02:24.878Z",
   "news": {
-    "鳳梨": [
-      {
-        "title": "從果汁攤走進國際品牌供應鏈 大嘴 Great Mouth的農產加工創新之路 - 三立新聞",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mYlQ2WUZmWjd3XzdoRU5QY2pOTWozX2VyOEZoU3JFbl9NS3IyTmdVb200VTdRdEI5bWtVLTBHQTlUVkNkTTQwZmZBRQ?oc=5",
-        "source": "三立新聞",
-        "date": "2026-12-17",
-        "tag": "market"
-      },
-      {
-        "title": "台灣水果外銷再下一城！農業部：鳳梨釋迦即起可輸入歐盟市場 - 自由時報",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RZzhxdE5kT01PMzBmMnU3cXVyNHBuMzhBcXNDeGJQSGZXWnFKVThBWnM4anZVV3MyQ25TYktnRWlaMFdTaUxJRng0alRqRUxKUWdiRjEtcGlTMnFGSW5mMzhzSkpPWDkzMGfSAW9BVV95cUxQNi05LWJlY3BIcmhYdkNxNU9PV1liUUlXTE00MFNHY3RhLXVDYUFZc0laLWd3UE1Dc0RDdVVrVnZSd0cxRENtTEJlbU04V1o3RjZFUXlHa1p5Q2FSN21xSFJrQVJORVMxdkJVOXJWVjA?oc=5",
-        "source": "自由時報",
-        "date": "2026-12-16",
-        "tag": "policy"
-      },
-      {
-        "title": "金鑽鳳梨登上國際連鎖比薩品牌 大嘴從截切水果做到年加工4800噸蔬果 - PChome Online 新聞",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORUFnbkFTQVJSYnljWDhqYnpRczl5eXlNb3VKbl9BVS1nU3kzMExHQk5IdzV2V3ctY0ItRk1HM0lHVk5LUXdJT1RZeWgxbG5BQVRhMmhRWHlxSUlPYkJlXzZ4UjFBeGp1SURzLUtOTGw5VWhLSl9EZ0ctQXc2Q1hLSXhNRjdaclE?oc=5",
-        "source": "PChome Online 新聞",
-        "date": "2026-12-16",
-        "tag": "market"
-      },
-      {
-        "title": "蛋荒重演？蛋價漲３成 過年前這共識拍板 - 鏡週刊Mirror Media",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJcGhlRlBHa0M5OVNtUWZhNmVwQ253dXYwUXRWYW9QTWlkb2tNc3I2VDFld2NvMHBMUlR3QWp4cy1hUzl4dXJGOFhBajlzZ0pMdjhNMVA5dWt1QUFn?oc=5",
-        "source": "鏡週刊Mirror Media",
-        "date": "2026-12-17",
-        "tag": "price"
-      }
-    ],
+    "鳳梨": [],
     "芒果": [],
-    "荔枝": [
-      {
-        "title": "台蛋價逼近“蛋荒”高點 當局稱明年1月中有望回穩 - www.hkcna.hk",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WVXZOTklzaVlwT1dvcU43SjJzeV9zLW14UHc1SDNjZnYyR21IMTY5SmpCWnhaYTUzZFNDSnRhU0RqcWZPWnRwQW5BU0lKZzluV05TYThTZ3RBeWFXbTRvdjJfeDNVNU1tY3RpYjlTaw?oc=5",
-        "source": "www.hkcna.hk",
-        "date": "2026-12-14",
-        "tag": "market"
-      }
-    ],
+    "荔枝": [],
     "香蕉": [],
     "木瓜": [],
     "葡萄": [
@@ -87,36 +50,7 @@
         "tag": "market"
       }
     ],
-    "釋迦": [
-      {
-        "title": "台灣水果外銷再下一城！農業部：鳳梨釋迦即起可輸入歐盟市場 - 自由時報",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RZzhxdE5kT01PMzBmMnU3cXVyNHBuMzhBcXNDeGJQSGZXWnFKVThBWnM4anZVV3MyQ25TYktnRWlaMFdTaUxJRng0alRqRUxKUWdiRjEtcGlTMnFGSW5mMzhzSkpPWDkzMGfSAW9BVV95cUxQNi05LWJlY3BIcmhYdkNxNU9PV1liUUlXTE00MFNHY3RhLXVDYUFZc0laLWd3UE1Dc0RDdVVrVnZSd0cxRENtTEJlbU04V1o3RjZFUXlHa1p5Q2FSN21xSFJrQVJORVMxdkJVOXJWVjA?oc=5",
-        "source": "自由時報",
-        "date": "2026-12-16",
-        "tag": "policy"
-      },
-      {
-        "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - 蕃新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0bFBxdVcwMWw1bkJFc2ZtYmRvZjVfWDdzQnZzdXRPME9vSS1Edk1XX0pmY0c5bHlpZEdGTGJrcXM2S1RfdTZVT1pyOVBNUGtjSWc?oc=5",
-        "source": "蕃新聞",
-        "date": "2026-12-13",
-        "tag": "policy"
-      },
-      {
-        "title": "蛋價停漲！批發價維持52元 農業部：明年1月中旬後可望回穩 - 知新聞",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NSTR1WEV5bWZ0RmNDRnA4Vmx5cFJmUE16cnc2Umc1LWhnLXNqLWJqVS1PZERxRHRBRDl6NC1LTDhYdVo4U3JqN05sbW1tNGV6anBiNHR3UWRnV0pqaVdXVzRBVHQtNXFLWlBDWUNYNA?oc=5",
-        "source": "知新聞",
-        "date": "2026-12-13",
-        "tag": "policy"
-      },
-      {
-        "title": "釋迦結合手搖！ 店員「厭世剝籽」 鳳梨釋迦卻遇銷售困境 - LIFE 生活網",
-        "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYjM0YnotbUFtUjhmbXJfZk8yaUE2dTZrS2ZYSjRzVXJDaFZfTlRPeW5RWnA1LUR2YmROaU5ERW5JQlRRbTNacEZWcE5YY2ozYzZZRUNSa185Vk5VLWpQX1hZYXNuT3hEZDVRUlBPWDExR1M1TFhkampCNWMwSGNjS3ppbHFETndBV0lyT3pUWFo0SVFkQjVGcFdWdF85dEF0WUdCdDhzeTE3dG4xZzVET0ljdjlqYzlpeEhjeE9oRjFVNXAwVVUzTDRSLUp1NEJWX1YzVlBTWUlBQnBXLTJ2U0tUa3hTdFBkNmFMX0EwTTRCaGtVRlhhVXpuRU9mN1M4MGxxV1gzbU50SmRIOEw1SnF2MnJRaU0wTTN0cEEtd2hCc1RlSlY3bXEzTmVYaV9EckNVc1VTSkZsTzZCem9QVUJVUjJqOFR1bWdrRlVpc05tXzQ?oc=5",
-        "source": "LIFE 生活網",
-        "date": "2026-12-14",
-        "tag": "market"
-      }
-    ],
+    "釋迦": [],
     "龍眼": [],
     "番石榴": [
       {
