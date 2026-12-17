@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:22:41.102Z",
+  "updatedAt": "2026-12-17T18:26:02.715Z",
   "news": {
     "鳳梨": [
       {
@@ -32,7 +32,15 @@
       }
     ],
     "芒果": [],
-    "荔枝": [],
+    "荔枝": [
+      {
+        "title": "台蛋價逼近“蛋荒”高點 當局稱明年1月中有望回穩 - www.hkcna.hk",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WVXZOTklzaVlwT1dvcU43SjJzeV9zLW14UHc1SDNjZnYyR21IMTY5SmpCWnhaYTUzZFNDSnRhU0RqcWZPWnRwQW5BU0lKZzluV05TYThTZ3RBeWFXbTRvdjJfeDNVNU1tY3RpYjlTaw?oc=5",
+        "source": "www.hkcna.hk",
+        "date": "2026-12-14",
+        "tag": "market"
+      }
+    ],
     "香蕉": [],
     "木瓜": [],
     "葡萄": [
@@ -79,7 +87,36 @@
         "tag": "market"
       }
     ],
-    "釋迦": [],
+    "釋迦": [
+      {
+        "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - 蕃新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0bFBxdVcwMWw1bkJFc2ZtYmRvZjVfWDdzQnZzdXRPME9vSS1Edk1XX0pmY0c5bHlpZEdGTGJrcXM2S1RfdTZVT1pyOVBNUGtjSWc?oc=5",
+        "source": "蕃新聞",
+        "date": "2026-12-13",
+        "tag": "policy"
+      },
+      {
+        "title": "蛋價停漲！批發價維持52元 農業部：明年1月中旬後可望回穩 - 知新聞",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NSTR1WEV5bWZ0RmNDRnA4Vmx5cFJmUE16cnc2Umc1LWhnLXNqLWJqVS1PZERxRHRBRDl6NC1LTDhYdVo4U3JqN05sbW1tNGV6anBiNHR3UWRnV0pqaVdXVzRBVHQtNXFLWlBDWUNYNA?oc=5",
+        "source": "知新聞",
+        "date": "2026-12-13",
+        "tag": "policy"
+      },
+      {
+        "title": "免看中國臉色！台灣鳳梨釋迦成功叩關歐盟 全球僅６國獲准輸銷超風光 | 三立新聞網 - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kRFUyNkFJekdEdS1XZ2lZRXZPQmk4enZRQU5NVi1HbDlUMUhiTVpjNG5UNkxSSGd4V3pEc1RhaW9xMzNKNGtCaWNwWlR1Rmc5Q2ZJRi1B?oc=5",
+        "source": "LINE TODAY",
+        "date": "2026-12-16",
+        "tag": "market"
+      },
+      {
+        "title": "釋迦結合手搖！ 店員「厭世剝籽」 鳳梨釋迦卻遇銷售困境 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYjM0YnotbUFtUjhmbXJfZk8yaUE2dTZrS2ZYSjRzVXJDaFZfTlRPeW5RWnA1LUR2YmROaU5ERW5JQlRRbTNacEZWcE5YY2ozYzZZRUNSa185Vk5VLWpQX1hZYXNuT3hEZDVRUlBPWDExR1M1TFhkampCNWMwSGNjS3ppbHFETndBV0lyT3pUWFo0SVFkQjVGcFdWdF85dEF0WUdCdDhzeTE3dG4xZzVET0ljdjlqYzlpeEhjeE9oRjFVNXAwVVUzTDRSLUp1NEJWX1YzVlBTWUlBQnBXLTJ2U0tUa3hTdFBkNmFMX0EwTTRCaGtVRlhhVXpuRU9mN1M4MGxxV1gzbU50SmRIOEw1SnF2MnJRaU0wTTN0cEEtd2hCc1RlSlY3bXEzTmVYaV9EckNVc1VTSkZsTzZCem9QVUJVUjJqOFR1bWdrRlVpc05tXzQ?oc=5",
+        "source": "LIFE 生活網",
+        "date": "2026-12-14",
+        "tag": "market"
+      }
+    ],
     "龍眼": [],
     "番石榴": [
       {
