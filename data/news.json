@@ -1,7 +1,36 @@
 {
-  "updatedAt": "2026-12-17T11:02:24.878Z",
+  "updatedAt": "2026-12-17T14:22:41.102Z",
   "news": {
-    "鳳梨": [],
+    "鳳梨": [
+      {
+        "title": "從果汁攤走進國際品牌供應鏈 大嘴 Great Mouth的農產加工創新之路 - 三立新聞",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mYlQ2WUZmWjd3XzdoRU5QY2pOTWozX2VyOEZoU3JFbl9NS3IyTmdVb200VTdRdEI5bWtVLTBHQTlUVkNkTTQwZmZBRQ?oc=5",
+        "source": "三立新聞",
+        "date": "2026-12-17",
+        "tag": "market"
+      },
+      {
+        "title": "金鑽鳳梨登上國際連鎖比薩品牌 大嘴從截切水果做到年加工4800噸蔬果 - PChome Online 新聞",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORUFnbkFTQVJSYnljWDhqYnpRczl5eXlNb3VKbl9BVS1nU3kzMExHQk5IdzV2V3ctY0ItRk1HM0lHVk5LUXdJT1RZeWgxbG5BQVRhMmhRWHlxSUlPYkJlXzZ4UjFBeGp1SURzLUtOTGw5VWhLSl9EZ0ctQXc2Q1hLSXhNRjdaclE?oc=5",
+        "source": "PChome Online 新聞",
+        "date": "2026-12-16",
+        "tag": "market"
+      },
+      {
+        "title": "蛋荒重演？蛋價漲３成 過年前這共識拍板 - 鏡週刊Mirror Media",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJcGhlRlBHa0M5OVNtUWZhNmVwQ253dXYwUXRWYW9QTWlkb2tNc3I2VDFld2NvMHBMUlR3QWp4cy1hUzl4dXJGOFhBajlzZ0pMdjhNMVA5dWt1QUFn?oc=5",
+        "source": "鏡週刊Mirror Media",
+        "date": "2026-12-17",
+        "tag": "price"
+      },
+      {
+        "title": "免看中國臉色！台灣鳳梨釋迦成功叩關歐盟 全球僅６國獲准輸銷超風光 | 三立新聞網 - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kRFUyNkFJekdEdS1XZ2lZRXZPQmk4enZRQU5NVi1HbDlUMUhiTVpjNG5UNkxSSGd4V3pEc1RhaW9xMzNKNGtCaWNwWlR1Rmc5Q2ZJRi1B?oc=5",
+        "source": "LINE TODAY",
+        "date": "2026-12-16",
+        "tag": "market"
+      }
+    ],
     "芒果": [],
     "荔枝": [],
     "香蕉": [],
