@@ -1,7 +1,36 @@
 {
-  "updatedAt": "2026-12-17T20:36:28.337Z",
+  "updatedAt": "2026-12-18T01:14:47.601Z",
   "news": {
-    "鳳梨": [],
+    "鳳梨": [
+      {
+        "title": "從果汁攤走進國際品牌供應鏈 大嘴 Great Mouth的農產加工創新之路 - 三立新聞",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mYlQ2WUZmWjd3XzdoRU5QY2pOTWozX2VyOEZoU3JFbl9NS3IyTmdVb200VTdRdEI5bWtVLTBHQTlUVkNkTTQwZmZBRQ?oc=5",
+        "source": "三立新聞",
+        "date": "2026-12-17",
+        "tag": "market"
+      },
+      {
+        "title": "金鑽鳳梨登上國際連鎖比薩品牌大嘴從截切水果做到年加工4800噸蔬果- 生活新聞 - PChome Online 新聞",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORUFnbkFTQVJSYnljWDhqYnpRczl5eXlNb3VKbl9BVS1nU3kzMExHQk5IdzV2V3ctY0ItRk1HM0lHVk5LUXdJT1RZeWgxbG5BQVRhMmhRWHlxSUlPYkJlXzZ4UjFBeGp1SURzLUtOTGw5VWhLSl9EZ0ctQXc2Q1hLSXhNRjdaclE?oc=5",
+        "source": "PChome Online 新聞",
+        "date": "2026-12-16",
+        "tag": "market"
+      },
+      {
+        "title": "免看中國臉色！台灣鳳梨釋迦成功叩關歐盟 全球僅６國獲准輸銷超風光 | 三立新聞網 - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kRFUyNkFJekdEdS1XZ2lZRXZPQmk4enZRQU5NVi1HbDlUMUhiTVpjNG5UNkxSSGd4V3pEc1RhaW9xMzNKNGtCaWNwWlR1Rmc5Q2ZJRi1B?oc=5",
+        "source": "LINE TODAY",
+        "date": "2026-12-16",
+        "tag": "market"
+      },
+      {
+        "title": "蛋荒重演？蛋價漲３成 過年前這共識拍板 - 鏡週刊Mirror Media",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJcGhlRlBHa0M5OVNtUWZhNmVwQ253dXYwUXRWYW9QTWlkb2tNc3I2VDFld2NvMHBMUlR3QWp4cy1hUzl4dXJGOFhBajlzZ0pMdjhNMVA5dWt1QUFn?oc=5",
+        "source": "鏡週刊Mirror Media",
+        "date": "2026-12-17",
+        "tag": "price"
+      }
+    ],
     "芒果": [],
     "荔枝": [
       {
@@ -28,16 +57,16 @@
     "西瓜": [],
     "柳橙": [
       {
-        "title": "「有我在你怕什麼！」李曉鐘暖心護女 李凱倫接棒延續20年柳丁情 | 自由電子報 - LINE TODAY",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54RVJDVnlmbUFwdE9IX1lfTUFvcklfcUpYNjhIRkRuZVVYeEcxYVhrUW0zd0dvNUdRV1dGaTdfRURDakV6V085OWM3ejZzbTU1RVE5ekV3?oc=5",
-        "source": "LINE TODAY",
-        "date": "2026-12-17",
-        "tag": "market"
-      },
-      {
         "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 工商時報",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qV0lLX1hnbDVUTTA0STFvZ2x2aHBUSXN0UTVTMGg1N3NTOFZTRlNUUlJldjNkVXBISV9aV1pPendQak05VXl1SGVHR0NEdlNNU0pEMFpDbDB2Q0FhaFpZ?oc=5",
         "source": "工商時報",
+        "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
+        "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - 墨新聞-MORE News",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DMGplU3BBU3NBUE1ReWZvd0Y5aDR2VE0tVmZjUUwtZ2pSYWFmOUNKSlllZVMyQnRxRjFoUHBQakIyQQ?oc=5",
+        "source": "墨新聞-MORE News",
         "date": "2026-12-10",
         "tag": "market"
       },
@@ -46,6 +75,13 @@
         "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQbFQtUzdETkdQWEJjS3UwVDM3M2FTYXp3YmNzZGRNVlFObXZmTXlzRXFCcUMtWGJIb3Zfc1dianZCS2M5VDU2OXJiM29HMXA4aVRST3dndlhudmptSU9WYjh2TXB0eFNjdEZRRXNzQWtUVTdMNTBhY0VKc0JjeFRTSk9DX2gxYmszaS1HUWRGazd3NkN0LUJISDFSLTdnQVhuaU83a3RDOVN3bFRyWTF1U013TmxqLTdWdG5manRudklBcU9yZnFMZTZiQTlHTTJJMW5XQkZCWUp3OTh2eHpRNE52MnNTOVRYc3B1ZjR0elhQT2U4NmotX0tOeWxUWm9ITHl4a3NLSUJwb1ZuMF9PbmRSb0xxZ2d5LXBtQWlETFE2Z09mQmJzMG96NXBmcUlfMWktLUVHVjQ5M1JQRUZDUHVaSlk5NlFvVGpyWGY2WQ?oc=5",
         "source": "LIFE 生活網",
         "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
+        "title": "「有我在你怕什麼！」李曉鐘暖心護女 李凱倫接棒延續20年柳丁情 | 自由電子報 - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54RVJDVnlmbUFwdE9IX1lfTUFvcklfcUpYNjhIRkRuZVVYeEcxYVhrUW0zd0dvNUdRV1dGaTdfRURDakV6V085OWM3ejZzbTU1RVE5ekV3?oc=5",
+        "source": "LINE TODAY",
+        "date": "2026-12-17",
         "tag": "market"
       }
     ],
@@ -59,13 +95,6 @@
       }
     ],
     "釋迦": [
-      {
-        "title": "水果外銷再+1！台灣「鳳梨釋迦」可銷至歐盟 - Yahoo新聞",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOLXl4RV9xdXowRGV1VEhwdFd4ZkI5TXl3X1BXMzdHcXJyajNOX051RkhXbHVNVjZhdVp3b0FHVzNWY19FNjhhMHlpX09FbGxld29tMkdaa3JSNU0tWEZJN3l6VGc0Mk1DcDZ1ODFWQVFCbldTYTlVT29NWkxkWFNXQ2Z4c3d6Mkh3TzFXU0VsRXp6QXd5WmN4Mmh2U1RiT1NYdTVBc1lqU1Bvc3g0dGdvTG9aSVFIdF95SENWSFZPVmIwY1YwSmpkUU9TRzRsWjcySHVQSFUxdWZ1bWdfUGVvV2xoMWo1cFlnaXpfb21Fb3U1emd5c3N6X1E2bUducXBJV1RmMndSWENUTWxuVWVJeHJsRU8zbVRGYkE?oc=5",
-        "source": "Yahoo新聞",
-        "date": "2026-12-16",
-        "tag": "market"
-      },
       {
         "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - 蕃新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0bFBxdVcwMWw1bkJFc2ZtYmRvZjVfWDdzQnZzdXRPME9vSS1Edk1XX0pmY0c5bHlpZEdGTGJrcXM2S1RfdTZVT1pyOVBNUGtjSWc?oc=5",
@@ -85,6 +114,13 @@
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kRFUyNkFJekdEdS1XZ2lZRXZPQmk4enZRQU5NVi1HbDlUMUhiTVpjNG5UNkxSSGd4V3pEc1RhaW9xMzNKNGtCaWNwWlR1Rmc5Q2ZJRi1B?oc=5",
         "source": "LINE TODAY",
         "date": "2026-12-16",
+        "tag": "market"
+      },
+      {
+        "title": "釋迦結合手搖！ 店員「厭世剝籽」 鳳梨釋迦卻遇銷售困境 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYjM0YnotbUFtUjhmbXJfZk8yaUE2dTZrS2ZYSjRzVXJDaFZfTlRPeW5RWnA1LUR2YmROaU5ERW5JQlRRbTNacEZWcE5YY2ozYzZZRUNSa185Vk5VLWpQX1hZYXNuT3hEZDVRUlBPWDExR1M1TFhkampCNWMwSGNjS3ppbHFETndBV0lyT3pUWFo0SVFkQjVGcFdWdF85dEF0WUdCdDhzeTE3dG4xZzVET0ljdjlqYzlpeEhjeE9oRjFVNXAwVVUzTDRSLUp1NEJWX1YzVlBTWUlBQnBXLTJ2U0tUa3hTdFBkNmFMX0EwTTRCaGtVRlhhVXpuRU9mN1M4MGxxV1gzbU50SmRIOEw1SnF2MnJRaU0wTTN0cEEtd2hCc1RlSlY3bXEzTmVYaV9EckNVc1VTSkZsTzZCem9QVUJVUjJqOFR1bWdrRlVpc05tXzQ?oc=5",
+        "source": "LIFE 生活網",
+        "date": "2026-12-14",
         "tag": "market"
       }
     ],
