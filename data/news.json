@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:41:21.355Z",
+  "updatedAt": "2026-12-19T07:49:24.940Z",
   "news": {
     "鳳梨": [
       {
@@ -55,7 +55,36 @@
     "蓮霧": [],
     "草莓": [],
     "西瓜": [],
-    "柳橙": [],
+    "柳橙": [
+      {
+        "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - 墨新聞-MORE News",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DMGplU3BBU3NBUE1ReWZvd0Y5aDR2VE0tVmZjUUwtZ2pSYWFmOUNKSlllZVMyQnRxRjFoUHBQakIyQQ?oc=5",
+        "source": "墨新聞-MORE News",
+        "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
+        "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQbFQtUzdETkdQWEJjS3UwVDM3M2FTYXp3YmNzZGRNVlFObXZmTXlzRXFCcUMtWGJIb3Zfc1dianZCS2M5VDU2OXJiM29HMXA4aVRST3dndlhudmptSU9WYjh2TXB0eFNjdEZRRXNzQWtUVTdMNTBhY0VKc0JjeFRTSk9DX2gxYmszaS1HUWRGazd3NkN0LUJISDFSLTdnQVhuaU83a3RDOVN3bFRyWTF1U013TmxqLTdWdG5manRudklBcU9yZnFMZTZiQTlHTTJJMW5XQkZCWUp3OTh2eHpRNE52MnNTOVRYc3B1ZjR0elhQT2U4NmotX0tOeWxUWm9ITHl4a3NLSUJwb1ZuMF9PbmRSb0xxZ2d5LXBtQWlETFE2Z09mQmJzMG96NXBmcUlfMWktLUVHVjQ5M1JQRUZDUHVaSlk5NlFvVGpyWGY2WQ?oc=5",
+        "source": "LIFE 生活網",
+        "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
+        "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 工商時報",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qV0lLX1hnbDVUTTA0STFvZ2x2aHBUSXN0UTVTMGg1N3NTOFZTRlNUUlJldjNkVXBISV9aV1pPendQak05VXl1SGVHR0NEdlNNU0pEMFpDbDB2Q0FhaFpZ?oc=5",
+        "source": "工商時報",
+        "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
+        "title": "「有我在你怕什麼！」李曉鐘暖心護女 李凱倫接棒延續20年柳丁情 | 自由電子報 - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54RVJDVnlmbUFwdE9IX1lfTUFvcklfcUpYNjhIRkRuZVVYeEcxYVhrUW0zd0dvNUdRV1dGaTdfRURDakV6V085OWM3ejZzbTU1RVE5ekV3?oc=5",
+        "source": "LINE TODAY",
+        "date": "2026-12-17",
+        "tag": "market"
+      }
+    ],
     "文旦": [
       {
         "title": "花蓮伴手禮新秀！《文旦復興》以瑞穗文旦打造青柚燒、柚見花蓮薯 - 群眾觀點",
@@ -88,10 +117,10 @@
         "tag": "market"
       },
       {
-        "title": "大陸新增台灣釋迦果園輸陸名單 農業部：未接獲通知 - 中時新聞網",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNG00Y0gwZWE5bHJPbl9FVy1GbjhZZDdZRmc2NVZPN3NNOGYwVF9tR1FrRm1TUUtPY3JTSDg1YmRBc1AtMVp2Mmc1WUNsNVppU0FJeExKeVRNT1k3RkhJMERGUkNuYVhnX21pRm5R?oc=5",
+        "title": "批發價52元創蛋荒後新高！明起凍漲 農業部：估1月中回穩 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41V2xDWHNYeDYxNDhaRHZrLWNYcjd5RkZrUUxScDJpeTZwNGpTMXRCRzdpMW5YVDdwWVhTck1VdEVCSkNDNFhDaDJZX2dQZnJzZHZzRk01N3c4RC1vQVh0bUdqUi1SUkM4NFdpUlln?oc=5",
         "source": "中時新聞網",
-        "date": "2026-12-02",
+        "date": "2026-12-13",
         "tag": "policy"
       }
     ],
