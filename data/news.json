@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:36:27.300Z",
+  "updatedAt": "2026-12-19T19:39:02.954Z",
   "news": {
     "鳳梨": [
       {
@@ -43,11 +43,26 @@
     ],
     "香蕉": [],
     "木瓜": [],
-    "葡萄": [],
+    "葡萄": [
+      {
+        "title": "雞蛋批發價飆52元創新高！農業部：不會缺蛋、不考慮進口 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yaS1SRWp6YV9oNDN1aUpObEo2ZzVsTHloaDJZRkpOS09TOWJpUjNHd2x6S3lJME9YdmN2M2J5MjJBNXpDWU1TZjFkZ3dheVI4Z0p3MkNaek9oSHgzZDNPQ1h3b0oydlNQNGZqWFp3?oc=5",
+        "source": "中時新聞網",
+        "date": "2026-12-08",
+        "tag": "policy"
+      }
+    ],
     "蓮霧": [],
     "草莓": [],
     "西瓜": [],
     "柳橙": [
+      {
+        "title": "批發52元、產地42.5元！明起蛋價凍漲 春節後漸回穩 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQYnFmcGlLdXc5RC16ZVY5ZHJtUWRJMUIxQUZPXzhfZzdtVFhhY253cDZ0dnJXMW9xc3pQcWp2cWJhWDJPak43SEh5SFAxT1Jza2RoLVBFaThaNUo3azNGNjRsa3NoNmQwTUFncmtLNlhIVUpZVDQyNVNQeEZNT21tZVFrQ19JSWlmTDVpYjNJWFdDZ3VnOTItR2JZQmg4SEMzVWxhd1ctc1RIQXYzR3A5YmJjMnBuWnZJNXQ3QnVpZE5IUTViTGYteXNDOGVuWkFELXBJY1Nyc29tRXZOd3J5Y1lxWmxzQUhVS3oxdUZkdHNkYndEMWxOcjJhQW1oUGtrR09aYkN4aFc5bjZoWEQ5WHVIWFlsUFlMUlkyNlZHb3lpR2dZUUNaOWVn?oc=5",
+        "source": "LIFE 生活網",
+        "date": "2026-12-13",
+        "tag": "market"
+      },
       {
         "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - 墨新聞-MORE News",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DMGplU3BBU3NBUE1ReWZvd0Y5aDR2VE0tVmZjUUwtZ2pSYWFmOUNKSlllZVMyQnRxRjFoUHBQakIyQQ?oc=5",
@@ -67,13 +82,6 @@
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qV0lLX1hnbDVUTTA0STFvZ2x2aHBUSXN0UTVTMGg1N3NTOFZTRlNUUlJldjNkVXBISV9aV1pPendQak05VXl1SGVHR0NEdlNNU0pEMFpDbDB2Q0FhaFpZ?oc=5",
         "source": "工商時報",
         "date": "2026-12-10",
-        "tag": "market"
-      },
-      {
-        "title": "「有我在你怕什麼！」李曉鐘暖心護女 李凱倫接棒延續20年柳丁情 | 自由電子報 - LINE TODAY",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54RVJDVnlmbUFwdE9IX1lfTUFvcklfcUpYNjhIRkRuZVVYeEcxYVhrUW0zd0dvNUdRV1dGaTdfRURDakV6V085OWM3ejZzbTU1RVE5ekV3?oc=5",
-        "source": "LINE TODAY",
-        "date": "2026-12-17",
         "tag": "market"
       }
     ],
