@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:25:27.712Z",
+  "updatedAt": "2026-12-20T07:55:47.896Z",
   "news": {
     "鳳梨": [
       {
@@ -57,17 +57,17 @@
     "西瓜": [],
     "柳橙": [
       {
-        "title": "批發52元、產地42.5元！明起蛋價凍漲 春節後漸回穩 - LIFE 生活網",
-        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQYnFmcGlLdXc5RC16ZVY5ZHJtUWRJMUIxQUZPXzhfZzdtVFhhY253cDZ0dnJXMW9xc3pQcWp2cWJhWDJPak43SEh5SFAxT1Jza2RoLVBFaThaNUo3azNGNjRsa3NoNmQwTUFncmtLNlhIVUpZVDQyNVNQeEZNT21tZVFrQ19JSWlmTDVpYjNJWFdDZ3VnOTItR2JZQmg4SEMzVWxhd1ctc1RIQXYzR3A5YmJjMnBuWnZJNXQ3QnVpZE5IUTViTGYteXNDOGVuWkFELXBJY1Nyc29tRXZOd3J5Y1lxWmxzQUhVS3oxdUZkdHNkYndEMWxOcjJhQW1oUGtrR09aYkN4aFc5bjZoWEQ5WHVIWFlsUFlMUlkyNlZHb3lpR2dZUUNaOWVn?oc=5",
-        "source": "LIFE 生活網",
-        "date": "2026-12-13",
-        "tag": "market"
-      },
-      {
         "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - 墨新聞-MORE News",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DMGplU3BBU3NBUE1ReWZvd0Y5aDR2VE0tVmZjUUwtZ2pSYWFmOUNKSlllZVMyQnRxRjFoUHBQakIyQQ?oc=5",
         "source": "墨新聞-MORE News",
         "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
+        "title": "批發52元、產地42.5元！明起蛋價凍漲 春節後漸回穩 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQYnFmcGlLdXc5RC16ZVY5ZHJtUWRJMUIxQUZPXzhfZzdtVFhhY253cDZ0dnJXMW9xc3pQcWp2cWJhWDJPak43SEh5SFAxT1Jza2RoLVBFaThaNUo3azNGNjRsa3NoNmQwTUFncmtLNlhIVUpZVDQyNVNQeEZNT21tZVFrQ19JSWlmTDVpYjNJWFdDZ3VnOTItR2JZQmg4SEMzVWxhd1ctc1RIQXYzR3A5YmJjMnBuWnZJNXQ3QnVpZE5IUTViTGYteXNDOGVuWkFELXBJY1Nyc29tRXZOd3J5Y1lxWmxzQUhVS3oxdUZkdHNkYndEMWxOcjJhQW1oUGtrR09aYkN4aFc5bjZoWEQ5WHVIWFlsUFlMUlkyNlZHb3lpR2dZUUNaOWVn?oc=5",
+        "source": "LIFE 生活網",
+        "date": "2026-12-13",
         "tag": "market"
       },
       {
@@ -127,9 +127,9 @@
     "龍眼": [],
     "番石榴": [
       {
-        "title": "茶葉、番石榴等322項農產品 301關稅調查仍享豁免 - UDN",
+        "title": "茶葉、番石榴等322項農產品 301關稅調查仍享豁免 - udn",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OcENZVVJxcU9Xc3owWkljRjVGMlAwQnB6NTJlNDI3UTU4bVd5YWlxc0NFVktwVzBVUklsVFRxRDRkdTJGZnNyTkFxUVNtQTly0gFWQVVfeXFMTldza0xtc3pWTVBwN2JHY1ZTTFEzYTBKQXEyQVQ2TXNlRzNIVV85QzViNUV6M1lRN0xWZnh6aEppa2hVYTJlNHdJY0xTcmNiSFRyVThmUnc?oc=5",
-        "source": "UDN",
+        "source": "udn",
         "date": "2026-11-26",
         "tag": "policy"
       }
@@ -158,6 +158,13 @@
         "source": "台灣新聞雲報",
         "date": "2026-11-24",
         "tag": "market"
+      },
+      {
+        "title": "獨家／番茄跌「番茄炒蛋」怎還是嘸？自助餐店：換蛋漲 - 東森新聞",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02MU5GNzZINDUtaV91c0F1Y1g2ZmJSUDZzWi11OW8zVDdRMFJpMHVST3FSelhoZm9TTG9jOXJxeXoyUzh3d3lQVUo2Qkx6ZE8yRVBDeA?oc=5",
+        "source": "東森新聞",
+        "date": "2026-12-20",
+        "tag": "price"
       }
     ],
     "花椰菜": [],
