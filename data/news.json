@@ -1,36 +1,7 @@
 {
-  "updatedAt": "2026-12-20T13:20:09.584Z",
+  "updatedAt": "2026-12-20T17:46:36.890Z",
   "news": {
-    "鳳梨": [
-      {
-        "title": "從果汁攤走進國際品牌供應鏈 大嘴 Great Mouth的農產加工創新之路 - 三立新聞",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mYlQ2WUZmWjd3XzdoRU5QY2pOTWozX2VyOEZoU3JFbl9NS3IyTmdVb200VTdRdEI5bWtVLTBHQTlUVkNkTTQwZmZBRQ?oc=5",
-        "source": "三立新聞",
-        "date": "2026-12-17",
-        "tag": "market"
-      },
-      {
-        "title": "金鑽鳳梨登上國際連鎖比薩品牌大嘴從截切水果做到年加工4800噸蔬果- 生活新聞 - PChome Online 新聞",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORUFnbkFTQVJSYnljWDhqYnpRczl5eXlNb3VKbl9BVS1nU3kzMExHQk5IdzV2V3ctY0ItRk1HM0lHVk5LUXdJT1RZeWgxbG5BQVRhMmhRWHlxSUlPYkJlXzZ4UjFBeGp1SURzLUtOTGw5VWhLSl9EZ0ctQXc2Q1hLSXhNRjdaclE?oc=5",
-        "source": "PChome Online 新聞",
-        "date": "2026-12-16",
-        "tag": "market"
-      },
-      {
-        "title": "蛋荒重演？蛋價漲３成 過年前這共識拍板 - 鏡週刊Mirror Media",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJcGhlRlBHa0M5OVNtUWZhNmVwQ253dXYwUXRWYW9QTWlkb2tNc3I2VDFld2NvMHBMUlR3QWp4cy1hUzl4dXJGOFhBajlzZ0pMdjhNMVA5dWt1QUFn?oc=5",
-        "source": "鏡週刊Mirror Media",
-        "date": "2026-12-17",
-        "tag": "price"
-      },
-      {
-        "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - 蕃新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0bFBxdVcwMWw1bkJFc2ZtYmRvZjVfWDdzQnZzdXRPME9vSS1Edk1XX0pmY0c5bHlpZEdGTGJrcXM2S1RfdTZVT1pyOVBNUGtjSWc?oc=5",
-        "source": "蕃新聞",
-        "date": "2026-12-13",
-        "tag": "policy"
-      }
-    ],
+    "鳳梨": [],
     "芒果": [],
     "荔枝": [
       {
@@ -44,6 +15,13 @@
     "香蕉": [],
     "木瓜": [],
     "葡萄": [
+      {
+        "title": "迎戰進口葡萄2-1》巨峰競爭力不足 農業部擬推新品種青玉搶回市場 - 自由時報",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aRHQ1N0ZaNVlyd1ozbFBzVEFWV2xHNDYxZTVMZWlKdUdWNng4SnJOOXdOa1haX05EdE1FTEFnbDlQRzM0S3hXTTRPYkpjVWFaaFplRWtBdWt2c2otYmU2Y0RSZGLSAWpBVV95cUxOeklScVhaTU9FWHUtako5RTRfeUxzSmFGTUZOcmZJaXpsWmxITXBJT3NnQTRRQ3hPa05CVzZnemhXR1R5TTA1cGlfQ0lyWnZBbUhrQ3VyOEhmT0JRNVpoQUVjOTJpckVweDdR?oc=5",
+        "source": "自由時報",
+        "date": "2026-12-20",
+        "tag": "policy"
+      },
       {
         "title": "雞蛋批發價飆52元創新高！農業部：不會缺蛋、不考慮進口 - 中時新聞網",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yaS1SRWp6YV9oNDN1aUpObEo2ZzVsTHloaDJZRkpOS09TOWJpUjNHd2x6S3lJME9YdmN2M2J5MjJBNXpDWU1TZjFkZ3dheVI4Z0p3MkNaek9oSHgzZDNPQ1h3b0oydlNQNGZqWFp3?oc=5",
@@ -71,21 +49,29 @@
         "tag": "market"
       },
       {
+        "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQbFQtUzdETkdQWEJjS3UwVDM3M2FTYXp3YmNzZGRNVlFObXZmTXlzRXFCcUMtWGJIb3Zfc1dianZCS2M5VDU2OXJiM29HMXA4aVRST3dndlhudmptSU9WYjh2TXB0eFNjdEZRRXNzQWtUVTdMNTBhY0VKc0JjeFRTSk9DX2gxYmszaS1HUWRGazd3NkN0LUJISDFSLTdnQVhuaU83a3RDOVN3bFRyWTF1U013TmxqLTdWdG5manRudklBcU9yZnFMZTZiQTlHTTJJMW5XQkZCWUp3OTh2eHpRNE52MnNTOVRYc3B1ZjR0elhQT2U4NmotX0tOeWxUWm9ITHl4a3NLSUJwb1ZuMF9PbmRSb0xxZ2d5LXBtQWlETFE2Z09mQmJzMG96NXBmcUlfMWktLUVHVjQ5M1JQRUZDUHVaSlk5NlFvVGpyWGY2WQ?oc=5",
+        "source": "LIFE 生活網",
+        "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
         "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 工商時報",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qV0lLX1hnbDVUTTA0STFvZ2x2aHBUSXN0UTVTMGg1N3NTOFZTRlNUUlJldjNkVXBISV9aV1pPendQak05VXl1SGVHR0NEdlNNU0pEMFpDbDB2Q0FhaFpZ?oc=5",
         "source": "工商時報",
         "date": "2026-12-10",
         "tag": "market"
-      },
+      }
+    ],
+    "文旦": [
       {
-        "title": "「有我在你怕什麼！」李曉鐘暖心護女 李凱倫接棒延續20年柳丁情 | 自由電子報 - LINE TODAY",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54RVJDVnlmbUFwdE9IX1lfTUFvcklfcUpYNjhIRkRuZVVYeEcxYVhrUW0zd0dvNUdRV1dGaTdfRURDakV6V085OWM3ejZzbTU1RVE5ekV3?oc=5",
-        "source": "LINE TODAY",
-        "date": "2026-12-17",
+        "title": "花蓮伴手禮新秀！《文旦復興》以瑞穗文旦打造青柚燒、柚見花蓮薯 - 群眾觀點",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xazBQTGJYQlRBc0ZaMXA4cEZCWXNmbUNOTzVpYUhnSkNHTG9EYmpBRWJxQ1VvU1lWMUtOb2tvRHlTWFJmSlN0ZA?oc=5",
+        "source": "群眾觀點",
+        "date": "2026-11-25",
         "tag": "market"
       }
     ],
-    "文旦": [],
     "釋迦": [
       {
         "title": "蛋價停漲！批發價維持52元 農業部：明年1月中旬後可望回穩 - 知新聞",
@@ -95,18 +81,18 @@
         "tag": "policy"
       },
       {
-        "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - 蕃新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0bFBxdVcwMWw1bkJFc2ZtYmRvZjVfWDdzQnZzdXRPME9vSS1Edk1XX0pmY0c5bHlpZEdGTGJrcXM2S1RfdTZVT1pyOVBNUGtjSWc?oc=5",
-        "source": "蕃新聞",
+        "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - maygoddejia.com.tw",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85Q0JhRktzREZxQ3FkZWNNVVJZd1NrTU5PYUdncHFkU0NKR25rS0M4bmJVQ3d6SDZkOVM4SWE4WXc2VWVMOVVjTkpaOA?oc=5",
+        "source": "maygoddejia.com.tw",
         "date": "2026-12-13",
         "tag": "policy"
       },
       {
-        "title": "釋迦結合手搖！ 店員「厭世剝籽」 鳳梨釋迦卻遇銷售困境 - LIFE 生活網",
-        "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYjM0YnotbUFtUjhmbXJfZk8yaUE2dTZrS2ZYSjRzVXJDaFZfTlRPeW5RWnA1LUR2YmROaU5ERW5JQlRRbTNacEZWcE5YY2ozYzZZRUNSa185Vk5VLWpQX1hZYXNuT3hEZDVRUlBPWDExR1M1TFhkampCNWMwSGNjS3ppbHFETndBV0lyT3pUWFo0SVFkQjVGcFdWdF85dEF0WUdCdDhzeTE3dG4xZzVET0ljdjlqYzlpeEhjeE9oRjFVNXAwVVUzTDRSLUp1NEJWX1YzVlBTWUlBQnBXLTJ2U0tUa3hTdFBkNmFMX0EwTTRCaGtVRlhhVXpuRU9mN1M4MGxxV1gzbU50SmRIOEw1SnF2MnJRaU0wTTN0cEEtd2hCc1RlSlY3bXEzTmVYaV9EckNVc1VTSkZsTzZCem9QVUJVUjJqOFR1bWdrRlVpc05tXzQ?oc=5",
-        "source": "LIFE 生活網",
-        "date": "2026-12-14",
-        "tag": "market"
+        "title": "大陸新增台灣釋迦果園輸陸名單 農業部：未接獲通知 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNG00Y0gwZWE5bHJPbl9FVy1GbjhZZDdZRmc2NVZPN3NNOGYwVF9tR1FrRm1TUUtPY3JTSDg1YmRBc1AtMVp2Mmc1WUNsNVppU0FJeExKeVRNT1k3RkhJMERGUkNuYVhnX21pRm5R?oc=5",
+        "source": "中時新聞網",
+        "date": "2026-12-02",
+        "tag": "policy"
       },
       {
         "title": "中國選後增台灣釋迦輸入名單 綠盼勿再政治封殺、養套殺 - UDN",
