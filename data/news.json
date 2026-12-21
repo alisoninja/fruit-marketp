@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:00:05.344Z",
+  "updatedAt": "2026-12-21T00:52:52.569Z",
   "news": {
     "鳳梨": [
       {
@@ -56,6 +56,13 @@
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yaS1SRWp6YV9oNDN1aUpObEo2ZzVsTHloaDJZRkpOS09TOWJpUjNHd2x6S3lJME9YdmN2M2J5MjJBNXpDWU1TZjFkZ3dheVI4Z0p3MkNaek9oSHgzZDNPQ1h3b0oydlNQNGZqWFp3?oc=5",
         "source": "中時新聞網",
         "date": "2026-12-08",
+        "tag": "policy"
+      },
+      {
+        "title": "雞蛋批發價本週持平52元 農業部估「這時間」回穩不用囤 - 自由時報",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tZ0tlMURfWEJSYXQ3NUNDVldDSllOSjFzZHNadThPYWlHdEduYXZVc0o2N0FjNU1rMWpwbS1Kek1MaDRrZHp4ZjgxTzNMQlBoRFJqTXFSWVk3UlNSWHZTYXU0cnLSAWpBVV95cUxQR29sNXRKWEdjRnBBOVd2RnRSVUp5VGpXRmw4ampxcHRyb2kyaUxxQ2ZZVjdXclFzWGlVX0NqZ29tcEtsY1FCUlV2dS1XOXBWbS1pUlBlY1NmdUJGSnRvY3kxb3MwTVlvb2xn?oc=5",
+        "source": "自由時報",
+        "date": "2026-12-13",
         "tag": "policy"
       }
     ],
@@ -134,9 +141,9 @@
     "龍眼": [],
     "番石榴": [
       {
-        "title": "茶葉、番石榴等322項農產品 301關稅調查仍享豁免 - udn",
+        "title": "茶葉、番石榴等322項農產品 301關稅調查仍享豁免 - UDN",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OcENZVVJxcU9Xc3owWkljRjVGMlAwQnB6NTJlNDI3UTU4bVd5YWlxc0NFVktwVzBVUklsVFRxRDRkdTJGZnNyTkFxUVNtQTly0gFWQVVfeXFMTldza0xtc3pWTVBwN2JHY1ZTTFEzYTBKQXEyQVQ2TXNlRzNIVV85QzViNUV6M1lRN0xWZnh6aEppa2hVYTJlNHdJY0xTcmNiSFRyVThmUnc?oc=5",
-        "source": "udn",
+        "source": "UDN",
         "date": "2026-11-26",
         "tag": "policy"
       }
@@ -153,6 +160,13 @@
     ],
     "番茄": [
       {
+        "title": "獨家／番茄跌「番茄炒蛋」怎還是嘸？自助餐店：換蛋漲 - 東森新聞",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02MU5GNzZINDUtaV91c0F1Y1g2ZmJSUDZzWi11OW8zVDdRMFJpMHVST3FSelhoZm9TTG9jOXJxeXoyUzh3d3lQVUo2Qkx6ZE8yRVBDeA?oc=5",
+        "source": "東森新聞",
+        "date": "2026-12-20",
+        "tag": "price"
+      },
+      {
         "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - 台灣好新聞",
         "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQWHdCQXFwR29LNkxaSEFfR2xqdFVmRVZYa0tORUNWWjRjeS0yTjVadW94YXZsMUV5bUlqU3RxcmcyT2NaOUNuUDdNaVBuaEVQSmZIS0c0LVNiekN1SXU4RTB6VnNYdVVjM045MjRYenNsLUlkdm52WnIwREtZQjFDRVc3aFE4RXIwUkZ2bGVSOUx4TnJBWmZzR2tSMk9VSWFBQzFXQWpsQTd3emd5SjJtM1hwak52TGNwbEEzaldLUTV0Yl9HYXJVTC1hY2xhRXNvX0xRajRyU1VpNHJYdW4tMmg5Yklfa3kwalNaRHZxV2xSMnRkeE5qbmJuVldYSHZFYzF6blltZ2p0cjJOSVRUT1IzamUxengtX2lOcjZaQ3BzLV9KUWVMU1NXSmRSeUM5MWhsY0RqUUI5OFNpSjVsamdCQWw0M3BrOWZWOXh6ZWdjbkNEd0xORjlSVFVwV29IbFlseGYtWVR1UXdPWFpYYjdvODFCUzFqQTBicnp3TmJmVDJId19MOWxpeFg?oc=5",
         "source": "台灣好新聞",
@@ -165,13 +179,6 @@
         "source": "台灣新聞雲報",
         "date": "2026-11-24",
         "tag": "market"
-      },
-      {
-        "title": "獨家／番茄跌「番茄炒蛋」怎還是嘸？自助餐店：換蛋漲 - 東森新聞",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02MU5GNzZINDUtaV91c0F1Y1g2ZmJSUDZzWi11OW8zVDdRMFJpMHVST3FSelhoZm9TTG9jOXJxeXoyUzh3d3lQVUo2Qkx6ZE8yRVBDeA?oc=5",
-        "source": "東森新聞",
-        "date": "2026-12-20",
-        "tag": "price"
       }
     ],
     "花椰菜": [],
