@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:43:20.373Z",
+  "updatedAt": "2026-12-21T08:46:53.633Z",
   "news": {
     "鳳梨": [
       {
@@ -57,21 +57,80 @@
         "source": "中時新聞網",
         "date": "2026-12-08",
         "tag": "policy"
-      },
-      {
-        "title": "雞蛋批發價本週持平52元 農業部估「這時間」回穩不用囤 - 自由時報",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tZ0tlMURfWEJSYXQ3NUNDVldDSllOSjFzZHNadThPYWlHdEduYXZVc0o2N0FjNU1rMWpwbS1Kek1MaDRrZHp4ZjgxTzNMQlBoRFJqTXFSWVk3UlNSWHZTYXU0cnLSAWpBVV95cUxQR29sNXRKWEdjRnBBOVd2RnRSVUp5VGpXRmw4ampxcHRyb2kyaUxxQ2ZZVjdXclFzWGlVX0NqZ29tcEtsY1FCUlV2dS1XOXBWbS1pUlBlY1NmdUJGSnRvY3kxb3MwTVlvb2xn?oc=5",
-        "source": "自由時報",
-        "date": "2026-12-13",
-        "tag": "policy"
       }
     ],
     "蓮霧": [],
     "草莓": [],
     "西瓜": [],
-    "柳橙": [],
-    "文旦": [],
-    "釋迦": [],
+    "柳橙": [
+      {
+        "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - 墨新聞-MORE News",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DMGplU3BBU3NBUE1ReWZvd0Y5aDR2VE0tVmZjUUwtZ2pSYWFmOUNKSlllZVMyQnRxRjFoUHBQakIyQQ?oc=5",
+        "source": "墨新聞-MORE News",
+        "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
+        "title": "批發52元、產地42.5元！明起蛋價凍漲 春節後漸回穩 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQYnFmcGlLdXc5RC16ZVY5ZHJtUWRJMUIxQUZPXzhfZzdtVFhhY253cDZ0dnJXMW9xc3pQcWp2cWJhWDJPak43SEh5SFAxT1Jza2RoLVBFaThaNUo3azNGNjRsa3NoNmQwTUFncmtLNlhIVUpZVDQyNVNQeEZNT21tZVFrQ19JSWlmTDVpYjNJWFdDZ3VnOTItR2JZQmg4SEMzVWxhd1ctc1RIQXYzR3A5YmJjMnBuWnZJNXQ3QnVpZE5IUTViTGYteXNDOGVuWkFELXBJY1Nyc29tRXZOd3J5Y1lxWmxzQUhVS3oxdUZkdHNkYndEMWxOcjJhQW1oUGtrR09aYkN4aFc5bjZoWEQ5WHVIWFlsUFlMUlkyNlZHb3lpR2dZUUNaOWVn?oc=5",
+        "source": "LIFE 生活網",
+        "date": "2026-12-13",
+        "tag": "market"
+      },
+      {
+        "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 工商時報",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qV0lLX1hnbDVUTTA0STFvZ2x2aHBUSXN0UTVTMGg1N3NTOFZTRlNUUlJldjNkVXBISV9aV1pPendQak05VXl1SGVHR0NEdlNNU0pEMFpDbDB2Q0FhaFpZ?oc=5",
+        "source": "工商時報",
+        "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
+        "title": "「有我在你怕什麼！」李曉鐘暖心護女 李凱倫接棒延續20年柳丁情 | 自由電子報 - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54RVJDVnlmbUFwdE9IX1lfTUFvcklfcUpYNjhIRkRuZVVYeEcxYVhrUW0zd0dvNUdRV1dGaTdfRURDakV6V085OWM3ejZzbTU1RVE5ekV3?oc=5",
+        "source": "LINE TODAY",
+        "date": "2026-12-17",
+        "tag": "market"
+      }
+    ],
+    "文旦": [
+      {
+        "title": "花蓮伴手禮新秀！《文旦復興》以瑞穗文旦打造青柚燒、柚見花蓮薯 - 群眾觀點",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xazBQTGJYQlRBc0ZaMXA4cEZCWXNmbUNOTzVpYUhnSkNHTG9EYmpBRWJxQ1VvU1lWMUtOb2tvRHlTWFJmSlN0ZA?oc=5",
+        "source": "群眾觀點",
+        "date": "2026-11-25",
+        "tag": "market"
+      }
+    ],
+    "釋迦": [
+      {
+        "title": "蛋價停漲！批發價維持52元 農業部：明年1月中旬後可望回穩 - 知新聞",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NSTR1WEV5bWZ0RmNDRnA4Vmx5cFJmUE16cnc2Umc1LWhnLXNqLWJqVS1PZERxRHRBRDl6NC1LTDhYdVo4U3JqN05sbW1tNGV6anBiNHR3UWRnV0pqaVdXVzRBVHQtNXFLWlBDWUNYNA?oc=5",
+        "source": "知新聞",
+        "date": "2026-12-13",
+        "tag": "policy"
+      },
+      {
+        "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - maygoddejia.com.tw",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85Q0JhRktzREZxQ3FkZWNNVVJZd1NrTU5PYUdncHFkU0NKR25rS0M4bmJVQ3d6SDZkOVM4SWE4WXc2VWVMOVVjTkpaOA?oc=5",
+        "source": "maygoddejia.com.tw",
+        "date": "2026-12-13",
+        "tag": "policy"
+      },
+      {
+        "title": "大陸新增台灣釋迦果園輸陸名單 農業部：未接獲通知 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNG00Y0gwZWE5bHJPbl9FVy1GbjhZZDdZRmc2NVZPN3NNOGYwVF9tR1FrRm1TUUtPY3JTSDg1YmRBc1AtMVp2Mmc1WUNsNVppU0FJeExKeVRNT1k3RkhJMERGUkNuYVhnX21pRm5R?oc=5",
+        "source": "中時新聞網",
+        "date": "2026-12-02",
+        "tag": "policy"
+      },
+      {
+        "title": "中國選後增台灣釋迦輸入名單 綠盼勿再政治封殺、養套殺 - UDN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4QkgycFlQb2c4WmE1bXFxc2ZaNEJmWkIyaU1uUXNDa3RQN3VfQ0NPX3B1SmxraHc3OTFjc1RtcmtvUnZyd3Q4Ym5DbWJaalA20gFWQVVfeXFMTmEtSXVCVG01Qm5zYkpBSF9XVlRZOWk0NlJybjVzWVVkQ3hxUmtWdk81OC13bjNiajJLWWVjYVYyTFJYQ0x6bFFITi1ZWnpzRnZ4bHB5NXc?oc=5",
+        "source": "UDN",
+        "date": "2026-12-02",
+        "tag": "market"
+      }
+    ],
     "龍眼": [],
     "番石榴": [],
     "檸檬": [],
