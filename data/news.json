@@ -1,36 +1,7 @@
 {
-  "updatedAt": "2026-12-22T05:16:40.671Z",
+  "updatedAt": "2026-12-22T08:31:29.283Z",
   "news": {
-    "鳳梨": [
-      {
-        "title": "從果汁攤走進國際品牌供應鏈 大嘴 Great Mouth的農產加工創新之路 - 三立新聞",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mYlQ2WUZmWjd3XzdoRU5QY2pOTWozX2VyOEZoU3JFbl9NS3IyTmdVb200VTdRdEI5bWtVLTBHQTlUVkNkTTQwZmZBRQ?oc=5",
-        "source": "三立新聞",
-        "date": "2026-12-17",
-        "tag": "market"
-      },
-      {
-        "title": "金鑽鳳梨登上國際連鎖比薩品牌 大嘴從截切水果做到年加工4800噸蔬果 - PChome Online 新聞",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORUFnbkFTQVJSYnljWDhqYnpRczl5eXlNb3VKbl9BVS1nU3kzMExHQk5IdzV2V3ctY0ItRk1HM0lHVk5LUXdJT1RZeWgxbG5BQVRhMmhRWHlxSUlPYkJlXzZ4UjFBeGp1SURzLUtOTGw5VWhLSl9EZ0ctQXc2Q1hLSXhNRjdaclE?oc=5",
-        "source": "PChome Online 新聞",
-        "date": "2026-12-16",
-        "tag": "market"
-      },
-      {
-        "title": "獨家》雞蛋批發價春節前不變！全聯缺蛋可能原因曝光 - 自由時報",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43U0Q4VXNQQnFsVHRrbjRjVXZ2NHU5b2xmelBhOG1TR0F2ME1PYkxtUFRYcDhRUTJRRGM0dTFIZ3FKRGhVMjN1blRXTWdpQ241enFSY1JKcW5LMUtJUGhRamRmSzXSAWpBVV95cUxQaVpqTlEzUEdYVDlyeUNkMUNYUTlJajZ2VVlyamEtRkxiV21qc0dyVzV3R3J3a2g5NEsyX05zQXdsazlYSjZacnZhakoxQTc3VzdqdmhHS0Q4aEFFZ2lKX2dEQXBkcm9hRDVn?oc=5",
-        "source": "自由時報",
-        "date": "2026-12-17",
-        "tag": "market"
-      },
-      {
-        "title": "蛋荒重演？蛋價漲３成 過年前這共識拍板 - 鏡週刊Mirror Media",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJcGhlRlBHa0M5OVNtUWZhNmVwQ253dXYwUXRWYW9QTWlkb2tNc3I2VDFld2NvMHBMUlR3QWp4cy1hUzl4dXJGOFhBajlzZ0pMdjhNMVA5dWt1QUFn?oc=5",
-        "source": "鏡週刊Mirror Media",
-        "date": "2026-12-17",
-        "tag": "price"
-      }
-    ],
+    "鳳梨": [],
     "芒果": [],
     "荔枝": [
       {
@@ -43,38 +14,23 @@
     ],
     "香蕉": [],
     "木瓜": [],
-    "葡萄": [
-      {
-        "title": "雞蛋批發價飆52元創新高！農業部：不會缺蛋、不考慮進口 - 中時新聞網",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yaS1SRWp6YV9oNDN1aUpObEo2ZzVsTHloaDJZRkpOS09TOWJpUjNHd2x6S3lJME9YdmN2M2J5MjJBNXpDWU1TZjFkZ3dheVI4Z0p3MkNaek9oSHgzZDNPQ1h3b0oydlNQNGZqWFp3?oc=5",
-        "source": "中時新聞網",
-        "date": "2026-12-08",
-        "tag": "policy"
-      },
-      {
-        "title": "自由日日Shoot》國產葡萄不耐儲運 專家籲落實分級 | 自由電子報 - LINE TODAY",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByU0dEejRsdE50WllWUlF0WXNEazU2UjFTVXpMQ1c1SHAxZVlubURQdXZGLURoQzBMX3dKU2NNUndwLVg3SVlFbDh3Q1dINFJONzhaTzhn?oc=5",
-        "source": "LINE TODAY",
-        "date": "2026-12-20",
-        "tag": "market"
-      }
-    ],
+    "葡萄": [],
     "蓮霧": [],
     "草莓": [],
     "西瓜": [],
     "柳橙": [
       {
-        "title": "批發52元、產地42.5元！明起蛋價凍漲 春節後漸回穩 - LIFE 生活網",
-        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQYnFmcGlLdXc5RC16ZVY5ZHJtUWRJMUIxQUZPXzhfZzdtVFhhY253cDZ0dnJXMW9xc3pQcWp2cWJhWDJPak43SEh5SFAxT1Jza2RoLVBFaThaNUo3azNGNjRsa3NoNmQwTUFncmtLNlhIVUpZVDQyNVNQeEZNT21tZVFrQ19JSWlmTDVpYjNJWFdDZ3VnOTItR2JZQmg4SEMzVWxhd1ctc1RIQXYzR3A5YmJjMnBuWnZJNXQ3QnVpZE5IUTViTGYteXNDOGVuWkFELXBJY1Nyc29tRXZOd3J5Y1lxWmxzQUhVS3oxdUZkdHNkYndEMWxOcjJhQW1oUGtrR09aYkN4aFc5bjZoWEQ5WHVIWFlsUFlMUlkyNlZHb3lpR2dZUUNaOWVn?oc=5",
-        "source": "LIFE 生活網",
-        "date": "2026-12-13",
-        "tag": "market"
-      },
-      {
         "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - 墨新聞-MORE News",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DMGplU3BBU3NBUE1ReWZvd0Y5aDR2VE0tVmZjUUwtZ2pSYWFmOUNKSlllZVMyQnRxRjFoUHBQakIyQQ?oc=5",
         "source": "墨新聞-MORE News",
         "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
+        "title": "批發52元、產地42.5元！明起蛋價凍漲 春節後漸回穩 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQYnFmcGlLdXc5RC16ZVY5ZHJtUWRJMUIxQUZPXzhfZzdtVFhhY253cDZ0dnJXMW9xc3pQcWp2cWJhWDJPak43SEh5SFAxT1Jza2RoLVBFaThaNUo3azNGNjRsa3NoNmQwTUFncmtLNlhIVUpZVDQyNVNQeEZNT21tZVFrQ19JSWlmTDVpYjNJWFdDZ3VnOTItR2JZQmg4SEMzVWxhd1ctc1RIQXYzR3A5YmJjMnBuWnZJNXQ3QnVpZE5IUTViTGYteXNDOGVuWkFELXBJY1Nyc29tRXZOd3J5Y1lxWmxzQUhVS3oxdUZkdHNkYndEMWxOcjJhQW1oUGtrR09aYkN4aFc5bjZoWEQ5WHVIWFlsUFlMUlkyNlZHb3lpR2dZUUNaOWVn?oc=5",
+        "source": "LIFE 生活網",
+        "date": "2026-12-13",
         "tag": "market"
       },
       {
@@ -110,17 +66,17 @@
         "tag": "policy"
       },
       {
-        "title": "中國選後增台灣釋迦輸入名單 綠盼勿再政治封殺、養套殺 - udn",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4QkgycFlQb2c4WmE1bXFxc2ZaNEJmWkIyaU1uUXNDa3RQN3VfQ0NPX3B1SmxraHc3OTFjc1RtcmtvUnZyd3Q4Ym5DbWJaalA20gFWQVVfeXFMTmEtSXVCVG01Qm5zYkpBSF9XVlRZOWk0NlJybjVzWVVkQ3hxUmtWdk81OC13bjNiajJLWWVjYVYyTFJYQ0x6bFFITi1ZWnpzRnZ4bHB5NXc?oc=5",
-        "source": "udn",
-        "date": "2026-12-02",
-        "tag": "market"
-      },
-      {
         "title": "獨家》雞蛋批發價春節前不變！全聯缺蛋可能原因曝光 - 自由時報",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43U0Q4VXNQQnFsVHRrbjRjVXZ2NHU5b2xmelBhOG1TR0F2ME1PYkxtUFRYcDhRUTJRRGM0dTFIZ3FKRGhVMjN1blRXTWdpQ241enFSY1JKcW5LMUtJUGhRamRmSzXSAWpBVV95cUxQaVpqTlEzUEdYVDlyeUNkMUNYUTlJajZ2VVlyamEtRkxiV21qc0dyVzV3R3J3a2g5NEsyX05zQXdsazlYSjZacnZhakoxQTc3VzdqdmhHS0Q4aEFFZ2lKX2dEQXBkcm9hRDVn?oc=5",
         "source": "自由時報",
         "date": "2026-12-17",
+        "tag": "market"
+      },
+      {
+        "title": "中國選後增台灣釋迦輸入名單 綠盼勿再政治封殺、養套殺 - udn",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4QkgycFlQb2c4WmE1bXFxc2ZaNEJmWkIyaU1uUXNDa3RQN3VfQ0NPX3B1SmxraHc3OTFjc1RtcmtvUnZyd3Q4Ym5DbWJaalA20gFWQVVfeXFMTmEtSXVCVG01Qm5zYkpBSF9XVlRZOWk0NlJybjVzWVVkQ3hxUmtWdk81OC13bjNiajJLWWVjYVYyTFJYQ0x6bFFITi1ZWnpzRnZ4bHB5NXc?oc=5",
+        "source": "udn",
+        "date": "2026-12-02",
         "tag": "market"
       },
       {
@@ -142,55 +98,10 @@
       }
     ],
     "檸檬": [],
-    "高麗菜": [
-      {
-        "title": "為什麼鼎泰豐的高麗菜特別好吃？不是小籠包、不是牛肉麵！日本人「100%最愛」一定會上癮的高麗菜炒法 - Cosmopolitan",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb1R5VjZramdhSWFLVE5jMWFiSzFCbVZwTGZ3Q250ZVZMOGR3TWxyYlYwMXNZRUl4NVFyUTFCelRmR3JySEhFQm9maEEyc3FtV1dZUHRFcC1mdGR1SF9TQ0o1MFBaSVZtVVNoR2hOYUVMTjNMeUk2VVhmNjFyVTVmZ0Q2bTdLcEU?oc=5",
-        "source": "Cosmopolitan",
-        "date": "2026-12-09",
-        "tag": "market"
-      },
-      {
-        "title": "高麗菜崩盤！產地價一顆5元菜農收入慘不忍睹∣官方網站新聞詳情∣花蓮新聞快報地方社區生活訊息大小事一手掌握 - 今日花蓮NEWS",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05RG02Y0l4QURWUHBfaXZNVVJmRzNwYU1RbGQwOGZRX29JY2JYdzNNRlFzYS0tSDNmb24wVGp6ei1XYm9nR254WUtLVFExbEROd3A3NUk4RHhPdw?oc=5",
-        "source": "今日花蓮NEWS",
-        "date": "2025-03-07",
-        "tag": "market"
-      }
-    ],
-    "番茄": [
-      {
-        "title": "桃市府力挺楊梅特色農業 黑柿番茄年產35公噸、青農跨域創新 - 台灣好新聞",
-        "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQWHdCQXFwR29LNkxaSEFfR2xqdFVmRVZYa0tORUNWWjRjeS0yTjVadW94YXZsMUV5bUlqU3RxcmcyT2NaOUNuUDdNaVBuaEVQSmZIS0c0LVNiekN1SXU4RTB6VnNYdVVjM045MjRYenNsLUlkdm52WnIwREtZQjFDRVc3aFE4RXIwUkZ2bGVSOUx4TnJBWmZzR2tSMk9VSWFBQzFXQWpsQTd3emd5SjJtM1hwak52TGNwbEEzaldLUTV0Yl9HYXJVTC1hY2xhRXNvX0xRajRyU1VpNHJYdW4tMmg5Yklfa3kwalNaRHZxV2xSMnRkeE5qbmJuVldYSHZFYzF6blltZ2p0cjJOSVRUT1IzamUxengtX2lOcjZaQ3BzLV9KUWVMU1NXSmRSeUM5MWhsY0RqUUI5OFNpSjVsamdCQWw0M3BrOWZWOXh6ZWdjbkNEd0xORjlSVFVwV29IbFlseGYtWVR1UXdPWFpYYjdvODFCUzFqQTBicnp3TmJmVDJId19MOWxpeFg?oc=5",
-        "source": "台灣好新聞",
-        "date": "2026-11-24",
-        "tag": "market"
-      },
-      {
-        "title": "楊梅黑柿番茄推廣活動 持續智慧農業及各項農業輔導提升產業價值 - LIFE 生活網",
-        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNbDlyV21pS0VNZy1KQ3ROY1l4SVZ5Y2dINk1sdWtLTnRKZ1loTllqVmhXRTdISzdQd0ItVkVUR01fbExHNl9GNW1BQzFXbHhta0pVZEhDa2lrTUd0dDI4MVl6bmgxVnV1eVhnanhzUTBFYnBid3NDeHRjZDFjTTlwMktHbHMyNklVcVM3R3N1b3ZVdjU1RWRVaGp6cnQxVVppSWEzWVJmaWtxUEJtTTM5cUdYVDlnWnM1aW81NWFEeF8zRWtoNEJpTFN0WjV3UHdIWGVCM1BUZkhJZEg4TmNWamo3Vy1oOGc2U0VJQXZFbldoTnpKSGlzTUg3YU1MdTZnWElNbEgtZVJ3WGI1SWN6cUo0Ry1MMTVOTExsMFdtdlRqUUhtaDZaSzQxUVpaMFJRVW5yZEt6N0hFdS0wNDBrenl3Y2swc0owVjEtUDVVVFVETEkxUmNTX1hSWnd5SXhpTy1JMjdwVGw1MHVydno0UkxsVWFqZkhWOEdHSDd6VUxlR0ROa3hHXzZiYm5PUWhrcWdwOUhoOUpOMHZjLU8zRWpMWi0?oc=5",
-        "source": "LIFE 生活網",
-        "date": "2026-11-24",
-        "tag": "market"
-      },
-      {
-        "title": "獨家／番茄跌「番茄炒蛋」怎還是嘸？自助餐店：換蛋漲 - 東森新聞",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02MU5GNzZINDUtaV91c0F1Y1g2ZmJSUDZzWi11OW8zVDdRMFJpMHVST3FSelhoZm9TTG9jOXJxeXoyUzh3d3lQVUo2Qkx6ZE8yRVBDeA?oc=5",
-        "source": "東森新聞",
-        "date": "2026-12-20",
-        "tag": "price"
-      }
-    ],
+    "高麗菜": [],
+    "番茄": [],
     "花椰菜": [],
-    "地瓜": [
-      {
-        "title": "第十屆科技農企業菁創獎揭曉十家業者從百香果育種到地瓜冷鏈外銷展現臺灣農業創新實力| 楊艾喬 | 地方新聞 - 風傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IaElyWUVITURHT25OZTM0SE0ybHlOZ0ZVdENNdVpDa1dwdmdIV0hXd0VFVWdxU3J4OXNLQ0k3RDFMTm0xYmhRTTNqdUl4UQ?oc=5",
-        "source": "風傳媒",
-        "date": "2026-12-10",
-        "tag": "market"
-      }
-    ],
+    "地瓜": [],
     "菠菜": [],
     "青花菜": [],
     "茄子": [],
