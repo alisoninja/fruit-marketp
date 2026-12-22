@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:00:46.836Z",
+  "updatedAt": "2026-12-22T14:49:55.217Z",
   "news": {
     "鳳梨": [
       {
@@ -41,7 +41,15 @@
         "tag": "market"
       }
     ],
-    "香蕉": [],
+    "香蕉": [
+      {
+        "title": "高雄香蕉價格回穩！高市農業局籲民眾多吃在地好蕉挺農友 - 三立新聞",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TdFVFUFFIZHI1SE85eHhvZ2wxTVRTVk1GUGdFRTJQN1F2elk2MGpuVVBXQ3NVM0pSY0ZraVU2VHZQUXBnM2lWU9IBTEFVX3lxTE1HY01ZSTBaN3FiSnJ5b0IweXhjMDUzSHNhZDMzMGRLOWlYMUt1anlNX0U1bE1QdUZkS1FESXBRREpZS2hPbjVocHpmVng?oc=5",
+        "source": "三立新聞",
+        "date": "2026-12-21",
+        "tag": "price"
+      }
+    ],
     "木瓜": [],
     "葡萄": [
       {
@@ -49,13 +57,6 @@
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yaS1SRWp6YV9oNDN1aUpObEo2ZzVsTHloaDJZRkpOS09TOWJpUjNHd2x6S3lJME9YdmN2M2J5MjJBNXpDWU1TZjFkZ3dheVI4Z0p3MkNaek9oSHgzZDNPQ1h3b0oydlNQNGZqWFp3?oc=5",
         "source": "中時新聞網",
         "date": "2026-12-08",
-        "tag": "policy"
-      },
-      {
-        "title": "雞蛋批發價本週持平52元 農業部估「這時間」回穩不用囤 - 自由時報",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tZ0tlMURfWEJSYXQ3NUNDVldDSllOSjFzZHNadThPYWlHdEduYXZVc0o2N0FjNU1rMWpwbS1Kek1MaDRrZHp4ZjgxTzNMQlBoRFJqTXFSWVk3UlNSWHZTYXU0cnLSAWpBVV95cUxQR29sNXRKWEdjRnBBOVd2RnRSVUp5VGpXRmw4ampxcHRyb2kyaUxxQ2ZZVjdXclFzWGlVX0NqZ29tcEtsY1FCUlV2dS1XOXBWbS1pUlBlY1NmdUJGSnRvY3kxb3MwTVlvb2xn?oc=5",
-        "source": "自由時報",
-        "date": "2026-12-13",
         "tag": "policy"
       }
     ],
