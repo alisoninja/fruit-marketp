@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:23:44.085Z",
+  "updatedAt": "2026-12-23T11:12:03.498Z",
   "news": {
     "鳳梨": [
       {
@@ -8,13 +8,6 @@
         "source": "三立新聞",
         "date": "2026-12-17",
         "tag": "market"
-      },
-      {
-        "title": "蛋荒重演？蛋價漲３成 過年前這共識拍板 - 鏡週刊Mirror Media",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJcGhlRlBHa0M5OVNtUWZhNmVwQ253dXYwUXRWYW9QTWlkb2tNc3I2VDFld2NvMHBMUlR3QWp4cy1hUzl4dXJGOFhBajlzZ0pMdjhNMVA5dWt1QUFn?oc=5",
-        "source": "鏡週刊Mirror Media",
-        "date": "2026-12-17",
-        "tag": "price"
       },
       {
         "title": "金鑽鳳梨登上國際連鎖比薩品牌 大嘴從截切水果做到年加工4800噸蔬果 - PChome Online 新聞",
@@ -29,6 +22,13 @@
         "source": "LIFE 生活網",
         "date": "2026-12-13",
         "tag": "policy"
+      },
+      {
+        "title": "蛋荒重演？蛋價漲３成 過年前這共識拍板 - 鏡週刊Mirror Media",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJcGhlRlBHa0M5OVNtUWZhNmVwQ253dXYwUXRWYW9QTWlkb2tNc3I2VDFld2NvMHBMUlR3QWp4cy1hUzl4dXJGOFhBajlzZ0pMdjhNMVA5dWt1QUFn?oc=5",
+        "source": "鏡週刊Mirror Media",
+        "date": "2026-12-17",
+        "tag": "price"
       }
     ],
     "芒果": [],
@@ -52,13 +52,6 @@
     ],
     "木瓜": [],
     "葡萄": [
-      {
-        "title": "迎戰進口葡萄2-1》巨峰競爭力不足 農業部擬推新品種青玉搶回市場 - 自由時報",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aRHQ1N0ZaNVlyd1ozbFBzVEFWV2xHNDYxZTVMZWlKdUdWNng4SnJOOXdOa1haX05EdE1FTEFnbDlQRzM0S3hXTTRPYkpjVWFaaFplRWtBdWt2c2otYmU2Y0RSZGLSAWpBVV95cUxOeklScVhaTU9FWHUtako5RTRfeUxzSmFGTUZOcmZJaXpsWmxITXBJT3NnQTRRQ3hPa05CVzZnemhXR1R5TTA1cGlfQ0lyWnZBbUhrQ3VyOEhmT0JRNVpoQUVjOTJpckVweDdR?oc=5",
-        "source": "自由時報",
-        "date": "2026-12-20",
-        "tag": "policy"
-      },
       {
         "title": "雞蛋批發價飆52元創新高！農業部：不會缺蛋、不考慮進口 - 中時新聞網",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yaS1SRWp6YV9oNDN1aUpObEo2ZzVsTHloaDJZRkpOS09TOWJpUjNHd2x6S3lJME9YdmN2M2J5MjJBNXpDWU1TZjFkZ3dheVI4Z0p3MkNaek9oSHgzZDNPQ1h3b0oydlNQNGZqWFp3?oc=5",
@@ -142,9 +135,9 @@
     "龍眼": [],
     "番石榴": [
       {
-        "title": "茶葉、番石榴等322項農產品 301關稅調查仍享豁免 - udn",
+        "title": "茶葉、番石榴等322項農產品 301關稅調查仍享豁免 - UDN",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OcENZVVJxcU9Xc3owWkljRjVGMlAwQnB6NTJlNDI3UTU4bVd5YWlxc0NFVktwVzBVUklsVFRxRDRkdTJGZnNyTkFxUVNtQTly0gFWQVVfeXFMTldza0xtc3pWTVBwN2JHY1ZTTFEzYTBKQXEyQVQ2TXNlRzNIVV85QzViNUV6M1lRN0xWZnh6aEppa2hVYTJlNHdJY0xTcmNiSFRyVThmUnc?oc=5",
-        "source": "udn",
+        "source": "UDN",
         "date": "2026-11-26",
         "tag": "policy"
       }
@@ -216,14 +209,6 @@
     "玉米": [],
     "南瓜": [],
     "苦瓜": [],
-    "蔥": [
-      {
-        "title": "從高產到穩產 臺灣青蔥的韌性之路 - 農傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SRU1zdUZ1b1VadXh4NFNUZHBnM2xlYVZIZXF6aHZnbnJDdGdqNXJPajFUQ3FTd2lfYi1ScGFzWXdDZGluMkxSSWxJNXA4VllERl9rRHBR?oc=5",
-        "source": "農傳媒",
-        "date": "2026-12-16",
-        "tag": "market"
-      }
-    ]
+    "蔥": []
   }
 }
