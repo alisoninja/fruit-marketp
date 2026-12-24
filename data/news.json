@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:21:33.044Z",
+  "updatedAt": "2026-12-24T11:11:45.224Z",
   "news": {
     "鳳梨": [
       {
@@ -41,15 +41,7 @@
         "tag": "market"
       }
     ],
-    "香蕉": [
-      {
-        "title": "高雄香蕉價格回穩！高市農業局籲民眾多吃在地好蕉挺農友 - 三立新聞",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TdFVFUFFIZHI1SE85eHhvZ2wxTVRTVk1GUGdFRTJQN1F2elk2MGpuVVBXQ3NVM0pSY0ZraVU2VHZQUXBnM2lWU9IBTEFVX3lxTE1HY01ZSTBaN3FiSnJ5b0IweXhjMDUzSHNhZDMzMGRLOWlYMUt1anlNX0U1bE1QdUZkS1FESXBRREpZS2hPbjVocHpmVng?oc=5",
-        "source": "三立新聞",
-        "date": "2026-12-21",
-        "tag": "price"
-      }
-    ],
+    "香蕉": [],
     "木瓜": [],
     "葡萄": [
       {
@@ -65,21 +57,29 @@
     "西瓜": [],
     "柳橙": [
       {
-        "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 工商時報",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qV0lLX1hnbDVUTTA0STFvZ2x2aHBUSXN0UTVTMGg1N3NTOFZTRlNUUlJldjNkVXBISV9aV1pPendQak05VXl1SGVHR0NEdlNNU0pEMFpDbDB2Q0FhaFpZ?oc=5",
-        "source": "工商時報",
-        "date": "2026-12-10",
-        "tag": "market"
-      },
-      {
         "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - 墨新聞-MORE News",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DMGplU3BBU3NBUE1ReWZvd0Y5aDR2VE0tVmZjUUwtZ2pSYWFmOUNKSlllZVMyQnRxRjFoUHBQakIyQQ?oc=5",
         "source": "墨新聞-MORE News",
         "date": "2026-12-10",
         "tag": "market"
+      },
+      {
+        "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 工商時報",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qV0lLX1hnbDVUTTA0STFvZ2x2aHBUSXN0UTVTMGg1N3NTOFZTRlNUUlJldjNkVXBISV9aV1pPendQak05VXl1SGVHR0NEdlNNU0pEMFpDbDB2Q0FhaFpZ?oc=5",
+        "source": "工商時報",
+        "date": "2026-12-10",
+        "tag": "market"
       }
     ],
-    "文旦": [],
+    "文旦": [
+      {
+        "title": "花蓮伴手禮新秀！《文旦復興》以瑞穗文旦打造青柚燒、柚見花蓮薯 - 群眾觀點",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xazBQTGJYQlRBc0ZaMXA4cEZCWXNmbUNOTzVpYUhnSkNHTG9EYmpBRWJxQ1VvU1lWMUtOb2tvRHlTWFJmSlN0ZA?oc=5",
+        "source": "群眾觀點",
+        "date": "2026-11-25",
+        "tag": "market"
+      }
+    ],
     "釋迦": [
       {
         "title": "蛋價停漲！批發價維持52元 農業部：明年1月中旬後可望回穩 - 知新聞",
@@ -96,26 +96,26 @@
         "tag": "policy"
       },
       {
+        "title": "中國選後增台灣釋迦輸入名單 綠盼勿再政治封殺、養套殺 - UDN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4QkgycFlQb2c4WmE1bXFxc2ZaNEJmWkIyaU1uUXNDa3RQN3VfQ0NPX3B1SmxraHc3OTFjc1RtcmtvUnZyd3Q4Ym5DbWJaalA20gFWQVVfeXFMTmEtSXVCVG01Qm5zYkpBSF9XVlRZOWk0NlJybjVzWVVkQ3hxUmtWdk81OC13bjNiajJLWWVjYVYyTFJYQ0x6bFFITi1ZWnpzRnZ4bHB5NXc?oc=5",
+        "source": "UDN",
+        "date": "2026-12-02",
+        "tag": "market"
+      },
+      {
         "title": "大陸新增台灣釋迦果園輸陸名單 農業部：未接獲通知 - 中時新聞網",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNG00Y0gwZWE5bHJPbl9FVy1GbjhZZDdZRmc2NVZPN3NNOGYwVF9tR1FrRm1TUUtPY3JTSDg1YmRBc1AtMVp2Mmc1WUNsNVppU0FJeExKeVRNT1k3RkhJMERGUkNuYVhnX21pRm5R?oc=5",
         "source": "中時新聞網",
         "date": "2026-12-02",
         "tag": "policy"
-      },
-      {
-        "title": "獨家》雞蛋批發價春節前不變！全聯缺蛋可能原因曝光 - 自由時報",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43U0Q4VXNQQnFsVHRrbjRjVXZ2NHU5b2xmelBhOG1TR0F2ME1PYkxtUFRYcDhRUTJRRGM0dTFIZ3FKRGhVMjN1blRXTWdpQ241enFSY1JKcW5LMUtJUGhRamRmSzXSAWpBVV95cUxQaVpqTlEzUEdYVDlyeUNkMUNYUTlJajZ2VVlyamEtRkxiV21qc0dyVzV3R3J3a2g5NEsyX05zQXdsazlYSjZacnZhakoxQTc3VzdqdmhHS0Q4aEFFZ2lKX2dEQXBkcm9hRDVn?oc=5",
-        "source": "自由時報",
-        "date": "2026-12-17",
-        "tag": "market"
       }
     ],
     "龍眼": [],
     "番石榴": [
       {
-        "title": "茶葉、番石榴等322項農產品 301關稅調查仍享豁免 - UDN",
+        "title": "茶葉、番石榴等322項農產品 301關稅調查仍享豁免 - udn",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OcENZVVJxcU9Xc3owWkljRjVGMlAwQnB6NTJlNDI3UTU4bVd5YWlxc0NFVktwVzBVUklsVFRxRDRkdTJGZnNyTkFxUVNtQTly0gFWQVVfeXFMTldza0xtc3pWTVBwN2JHY1ZTTFEzYTBKQXEyQVQ2TXNlRzNIVV85QzViNUV6M1lRN0xWZnh6aEppa2hVYTJlNHdJY0xTcmNiSFRyVThmUnc?oc=5",
-        "source": "UDN",
+        "source": "udn",
         "date": "2026-11-26",
         "tag": "policy"
       }
@@ -168,7 +168,15 @@
       }
     ],
     "花椰菜": [],
-    "地瓜": [],
+    "地瓜": [
+      {
+        "title": "第十屆科技農企業菁創獎揭曉十家業者從百香果育種到地瓜冷鏈外銷展現臺灣農業創新實力| 楊艾喬 | 地方新聞 - 風傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IaElyWUVITURHT25OZTM0SE0ybHlOZ0ZVdENNdVpDa1dwdmdIV0hXd0VFVWdxU3J4OXNLQ0k3RDFMTm0xYmhRTTNqdUl4UQ?oc=5",
+        "source": "風傳媒",
+        "date": "2026-12-10",
+        "tag": "market"
+      }
+    ],
     "菠菜": [],
     "青花菜": [],
     "茄子": [],
