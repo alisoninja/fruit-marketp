@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:11:45.224Z",
+  "updatedAt": "2026-12-24T14:40:53.159Z",
   "news": {
     "鳳梨": [
       {
@@ -41,7 +41,15 @@
         "tag": "market"
       }
     ],
-    "香蕉": [],
+    "香蕉": [
+      {
+        "title": "高雄香蕉價格回穩！高市農業局籲民眾多吃在地好蕉挺農友 - 三立新聞",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TdFVFUFFIZHI1SE85eHhvZ2wxTVRTVk1GUGdFRTJQN1F2elk2MGpuVVBXQ3NVM0pSY0ZraVU2VHZQUXBnM2lWU9IBTEFVX3lxTE1HY01ZSTBaN3FiSnJ5b0IweXhjMDUzSHNhZDMzMGRLOWlYMUt1anlNX0U1bE1QdUZkS1FESXBRREpZS2hPbjVocHpmVng?oc=5",
+        "source": "三立新聞",
+        "date": "2026-12-21",
+        "tag": "price"
+      }
+    ],
     "木瓜": [],
     "葡萄": [
       {
@@ -61,6 +69,13 @@
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DMGplU3BBU3NBUE1ReWZvd0Y5aDR2VE0tVmZjUUwtZ2pSYWFmOUNKSlllZVMyQnRxRjFoUHBQakIyQQ?oc=5",
         "source": "墨新聞-MORE News",
         "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
+        "title": "雲林柳丁睽違10多年再闖國際！18公噸直送新加坡最大連鎖超市 - 鉅聞天下",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzUm9UUXBjWDRMdjZNM05FMGlRc3pac2pYOXdIcl9ydWpxRUxxQVhyWXZ1aURuNkNvYmJRUmx4aW1lNXVGc01JYUk5RmV0eWJVMmpBMnZ4MGJZYXVfRFE?oc=5",
+        "source": "鉅聞天下",
+        "date": "2026-12-11",
         "tag": "market"
       },
       {
@@ -89,10 +104,10 @@
         "tag": "policy"
       },
       {
-        "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - LIFE 生活網",
-        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQV2FqbWM0ZnpONHkwNms3d3c4SWJMblRqdHBFWU5CMWluX05nVTg0TnozcjRKX2trbjk5N3lnWE5ScXlDYUFvay1ndExrSTZLZC0zY1M0MHdLd01MUnZ5WHAzNl9idE90R3pEZnprWXdTMTNCMWZmMzdBeVZCMHptVl9vMmttYk5tQUhqOTc2S0R4dFpSTFRtODhyYWFSRDhfRFRONGN6MHQwbW5IaVJVdW5XVDhoUnk2UUltSjlKSW1VNDJCSnhJemNYYzVZRFlOd1J4UkVnUjZCcDNGNTBtNHhYSmI1M1ktelhSUlJUd3ZXOU1Dc2ZyREhjTE1JdldXUDhDSi10Vk12NXNqbGpvRHdvMEhRTWtqenZuT1JJU3pRaUJFV2NJMmtEWG03ZUR4QUF4RXIwYTNINmpaX0dOa3ZnOXQzcEZ2WXNWNzJ4bmpvSVUzbG4wdEFHVWllSzFnNUFiNg?oc=5",
-        "source": "LIFE 生活網",
-        "date": "2026-12-13",
+        "title": "大陸新增台灣釋迦果園輸陸名單 農業部：未接獲通知 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNG00Y0gwZWE5bHJPbl9FVy1GbjhZZDdZRmc2NVZPN3NNOGYwVF9tR1FrRm1TUUtPY3JTSDg1YmRBc1AtMVp2Mmc1WUNsNVppU0FJeExKeVRNT1k3RkhJMERGUkNuYVhnX21pRm5R?oc=5",
+        "source": "中時新聞網",
+        "date": "2026-12-02",
         "tag": "policy"
       },
       {
@@ -103,19 +118,19 @@
         "tag": "market"
       },
       {
-        "title": "大陸新增台灣釋迦果園輸陸名單 農業部：未接獲通知 - 中時新聞網",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNG00Y0gwZWE5bHJPbl9FVy1GbjhZZDdZRmc2NVZPN3NNOGYwVF9tR1FrRm1TUUtPY3JTSDg1YmRBc1AtMVp2Mmc1WUNsNVppU0FJeExKeVRNT1k3RkhJMERGUkNuYVhnX21pRm5R?oc=5",
-        "source": "中時新聞網",
-        "date": "2026-12-02",
+        "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQV2FqbWM0ZnpONHkwNms3d3c4SWJMblRqdHBFWU5CMWluX05nVTg0TnozcjRKX2trbjk5N3lnWE5ScXlDYUFvay1ndExrSTZLZC0zY1M0MHdLd01MUnZ5WHAzNl9idE90R3pEZnprWXdTMTNCMWZmMzdBeVZCMHptVl9vMmttYk5tQUhqOTc2S0R4dFpSTFRtODhyYWFSRDhfRFRONGN6MHQwbW5IaVJVdW5XVDhoUnk2UUltSjlKSW1VNDJCSnhJemNYYzVZRFlOd1J4UkVnUjZCcDNGNTBtNHhYSmI1M1ktelhSUlJUd3ZXOU1Dc2ZyREhjTE1JdldXUDhDSi10Vk12NXNqbGpvRHdvMEhRTWtqenZuT1JJU3pRaUJFV2NJMmtEWG03ZUR4QUF4RXIwYTNINmpaX0dOa3ZnOXQzcEZ2WXNWNzJ4bmpvSVUzbG4wdEFHVWllSzFnNUFiNg?oc=5",
+        "source": "LIFE 生活網",
+        "date": "2026-12-13",
         "tag": "policy"
       }
     ],
     "龍眼": [],
     "番石榴": [
       {
-        "title": "茶葉、番石榴等322項農產品 301關稅調查仍享豁免 - udn",
+        "title": "茶葉、番石榴等322項農產品 301關稅調查仍享豁免 - UDN",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OcENZVVJxcU9Xc3owWkljRjVGMlAwQnB6NTJlNDI3UTU4bVd5YWlxc0NFVktwVzBVUklsVFRxRDRkdTJGZnNyTkFxUVNtQTly0gFWQVVfeXFMTldza0xtc3pWTVBwN2JHY1ZTTFEzYTBKQXEyQVQ2TXNlRzNIVV85QzViNUV6M1lRN0xWZnh6aEppa2hVYTJlNHdJY0xTcmNiSFRyVThmUnc?oc=5",
-        "source": "udn",
+        "source": "UDN",
         "date": "2026-11-26",
         "tag": "policy"
       }
