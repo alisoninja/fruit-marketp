@@ -1,9 +1,46 @@
 {
-  "updatedAt": "2026-12-24T02:01:47.468Z",
+  "updatedAt": "2026-12-24T04:39:55.568Z",
   "news": {
-    "鳳梨": [],
+    "鳳梨": [
+      {
+        "title": "從果汁攤走進國際品牌供應鏈 大嘴 Great Mouth的農產加工創新之路 - 三立新聞",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mYlQ2WUZmWjd3XzdoRU5QY2pOTWozX2VyOEZoU3JFbl9NS3IyTmdVb200VTdRdEI5bWtVLTBHQTlUVkNkTTQwZmZBRQ?oc=5",
+        "source": "三立新聞",
+        "date": "2026-12-17",
+        "tag": "market"
+      },
+      {
+        "title": "金鑽鳳梨登上國際連鎖比薩品牌 大嘴從截切水果做到年加工4800噸蔬果 - PChome Online 新聞",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORUFnbkFTQVJSYnljWDhqYnpRczl5eXlNb3VKbl9BVS1nU3kzMExHQk5IdzV2V3ctY0ItRk1HM0lHVk5LUXdJT1RZeWgxbG5BQVRhMmhRWHlxSUlPYkJlXzZ4UjFBeGp1SURzLUtOTGw5VWhLSl9EZ0ctQXc2Q1hLSXhNRjdaclE?oc=5",
+        "source": "PChome Online 新聞",
+        "date": "2026-12-16",
+        "tag": "market"
+      },
+      {
+        "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQV2FqbWM0ZnpONHkwNms3d3c4SWJMblRqdHBFWU5CMWluX05nVTg0TnozcjRKX2trbjk5N3lnWE5ScXlDYUFvay1ndExrSTZLZC0zY1M0MHdLd01MUnZ5WHAzNl9idE90R3pEZnprWXdTMTNCMWZmMzdBeVZCMHptVl9vMmttYk5tQUhqOTc2S0R4dFpSTFRtODhyYWFSRDhfRFRONGN6MHQwbW5IaVJVdW5XVDhoUnk2UUltSjlKSW1VNDJCSnhJemNYYzVZRFlOd1J4UkVnUjZCcDNGNTBtNHhYSmI1M1ktelhSUlJUd3ZXOU1Dc2ZyREhjTE1JdldXUDhDSi10Vk12NXNqbGpvRHdvMEhRTWtqenZuT1JJU3pRaUJFV2NJMmtEWG03ZUR4QUF4RXIwYTNINmpaX0dOa3ZnOXQzcEZ2WXNWNzJ4bmpvSVUzbG4wdEFHVWllSzFnNUFiNg?oc=5",
+        "source": "LIFE 生活網",
+        "date": "2026-12-13",
+        "tag": "policy"
+      },
+      {
+        "title": "獨家》雞蛋批發價春節前不變！全聯缺蛋可能原因曝光 - 自由時報",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43U0Q4VXNQQnFsVHRrbjRjVXZ2NHU5b2xmelBhOG1TR0F2ME1PYkxtUFRYcDhRUTJRRGM0dTFIZ3FKRGhVMjN1blRXTWdpQ241enFSY1JKcW5LMUtJUGhRamRmSzXSAWpBVV95cUxQaVpqTlEzUEdYVDlyeUNkMUNYUTlJajZ2VVlyamEtRkxiV21qc0dyVzV3R3J3a2g5NEsyX05zQXdsazlYSjZacnZhakoxQTc3VzdqdmhHS0Q4aEFFZ2lKX2dEQXBkcm9hRDVn?oc=5",
+        "source": "自由時報",
+        "date": "2026-12-17",
+        "tag": "market"
+      }
+    ],
     "芒果": [],
-    "荔枝": [],
+    "荔枝": [
+      {
+        "title": "台蛋價逼近“蛋荒”高點 當局稱明年1月中有望回穩 - www.hkcna.hk",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WVXZOTklzaVlwT1dvcU43SjJzeV9zLW14UHc1SDNjZnYyR21IMTY5SmpCWnhaYTUzZFNDSnRhU0RqcWZPWnRwQW5BU0lKZzluV05TYThTZ3RBeWFXbTRvdjJfeDNVNU1tY3RpYjlTaw?oc=5",
+        "source": "www.hkcna.hk",
+        "date": "2026-12-14",
+        "tag": "market"
+      }
+    ],
     "香蕉": [
       {
         "title": "高雄香蕉價格回穩！高市農業局籲民眾多吃在地好蕉挺農友 - 三立新聞",
@@ -14,25 +51,19 @@
       }
     ],
     "木瓜": [],
-    "葡萄": [],
+    "葡萄": [
+      {
+        "title": "雞蛋批發價飆52元創新高！農業部：不會缺蛋、不考慮進口 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yaS1SRWp6YV9oNDN1aUpObEo2ZzVsTHloaDJZRkpOS09TOWJpUjNHd2x6S3lJME9YdmN2M2J5MjJBNXpDWU1TZjFkZ3dheVI4Z0p3MkNaek9oSHgzZDNPQ1h3b0oydlNQNGZqWFp3?oc=5",
+        "source": "中時新聞網",
+        "date": "2026-12-08",
+        "tag": "policy"
+      }
+    ],
     "蓮霧": [],
     "草莓": [],
     "西瓜": [],
     "柳橙": [
-      {
-        "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - 墨新聞-MORE News",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DMGplU3BBU3NBUE1ReWZvd0Y5aDR2VE0tVmZjUUwtZ2pSYWFmOUNKSlllZVMyQnRxRjFoUHBQakIyQQ?oc=5",
-        "source": "墨新聞-MORE News",
-        "date": "2026-12-10",
-        "tag": "market"
-      },
-      {
-        "title": "雲林柳丁睽違10多年再闖國際！18公噸直送新加坡最大連鎖超市 - 鉅聞天下",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzUm9UUXBjWDRMdjZNM05FMGlRc3pac2pYOXdIcl9ydWpxRUxxQVhyWXZ1aURuNkNvYmJRUmx4aW1lNXVGc01JYUk5RmV0eWJVMmpBMnZ4MGJZYXVfRFE?oc=5",
-        "source": "鉅聞天下",
-        "date": "2026-12-11",
-        "tag": "market"
-      },
       {
         "title": "批發52元、產地42.5元！明起蛋價凍漲 春節後漸回穩 - LIFE 生活網",
         "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQYnFmcGlLdXc5RC16ZVY5ZHJtUWRJMUIxQUZPXzhfZzdtVFhhY253cDZ0dnJXMW9xc3pQcWp2cWJhWDJPak43SEh5SFAxT1Jza2RoLVBFaThaNUo3azNGNjRsa3NoNmQwTUFncmtLNlhIVUpZVDQyNVNQeEZNT21tZVFrQ19JSWlmTDVpYjNJWFdDZ3VnOTItR2JZQmg4SEMzVWxhd1ctc1RIQXYzR3A5YmJjMnBuWnZJNXQ3QnVpZE5IUTViTGYteXNDOGVuWkFELXBJY1Nyc29tRXZOd3J5Y1lxWmxzQUhVS3oxdUZkdHNkYndEMWxOcjJhQW1oUGtrR09aYkN4aFc5bjZoWEQ5WHVIWFlsUFlMUlkyNlZHb3lpR2dZUUNaOWVn?oc=5",
@@ -41,14 +72,36 @@
         "tag": "market"
       },
       {
+        "title": "雲林柳丁拓銷新加坡達18公噸創佳績！睽違逾10年重返NTUC連鎖超市 - 墨新聞-MORE News",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1DMGplU3BBU3NBUE1ReWZvd0Y5aDR2VE0tVmZjUUwtZ2pSYWFmOUNKSlllZVMyQnRxRjFoUHBQakIyQQ?oc=5",
+        "source": "墨新聞-MORE News",
+        "date": "2026-12-10",
+        "tag": "market"
+      },
+      {
         "title": "睽違10年！雲林柳丁重返星國最大超市 今年封櫃18公噸 - 工商時報",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qV0lLX1hnbDVUTTA0STFvZ2x2aHBUSXN0UTVTMGg1N3NTOFZTRlNUUlJldjNkVXBISV9aV1pPendQak05VXl1SGVHR0NEdlNNU0pEMFpDbDB2Q0FhaFpZ?oc=5",
         "source": "工商時報",
         "date": "2026-12-10",
         "tag": "market"
+      },
+      {
+        "title": "「有我在你怕什麼！」李曉鐘暖心護女 李凱倫接棒延續20年柳丁情 | 自由電子報 - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54RVJDVnlmbUFwdE9IX1lfTUFvcklfcUpYNjhIRkRuZVVYeEcxYVhrUW0zd0dvNUdRV1dGaTdfRURDakV6V085OWM3ejZzbTU1RVE5ekV3?oc=5",
+        "source": "LINE TODAY",
+        "date": "2026-12-17",
+        "tag": "market"
       }
     ],
-    "文旦": [],
+    "文旦": [
+      {
+        "title": "花蓮伴手禮新秀！《文旦復興》以瑞穗文旦打造青柚燒、柚見花蓮薯 - 群眾觀點",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xazBQTGJYQlRBc0ZaMXA4cEZCWXNmbUNOTzVpYUhnSkNHTG9EYmpBRWJxQ1VvU1lWMUtOb2tvRHlTWFJmSlN0ZA?oc=5",
+        "source": "群眾觀點",
+        "date": "2026-11-25",
+        "tag": "market"
+      }
+    ],
     "釋迦": [
       {
         "title": "蛋價停漲！批發價維持52元 農業部：明年1月中旬後可望回穩 - 知新聞",
@@ -58,10 +111,10 @@
         "tag": "policy"
       },
       {
-        "title": "大陸新增台灣釋迦果園輸陸名單 農業部：未接獲通知 - 中時新聞網",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNG00Y0gwZWE5bHJPbl9FVy1GbjhZZDdZRmc2NVZPN3NNOGYwVF9tR1FrRm1TUUtPY3JTSDg1YmRBc1AtMVp2Mmc1WUNsNVppU0FJeExKeVRNT1k3RkhJMERGUkNuYVhnX21pRm5R?oc=5",
-        "source": "中時新聞網",
-        "date": "2026-12-02",
+        "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - LIFE 生活網",
+        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQV2FqbWM0ZnpONHkwNms3d3c4SWJMblRqdHBFWU5CMWluX05nVTg0TnozcjRKX2trbjk5N3lnWE5ScXlDYUFvay1ndExrSTZLZC0zY1M0MHdLd01MUnZ5WHAzNl9idE90R3pEZnprWXdTMTNCMWZmMzdBeVZCMHptVl9vMmttYk5tQUhqOTc2S0R4dFpSTFRtODhyYWFSRDhfRFRONGN6MHQwbW5IaVJVdW5XVDhoUnk2UUltSjlKSW1VNDJCSnhJemNYYzVZRFlOd1J4UkVnUjZCcDNGNTBtNHhYSmI1M1ktelhSUlJUd3ZXOU1Dc2ZyREhjTE1JdldXUDhDSi10Vk12NXNqbGpvRHdvMEhRTWtqenZuT1JJU3pRaUJFV2NJMmtEWG03ZUR4QUF4RXIwYTNINmpaX0dOa3ZnOXQzcEZ2WXNWNzJ4bmpvSVUzbG4wdEFHVWllSzFnNUFiNg?oc=5",
+        "source": "LIFE 生活網",
+        "date": "2026-12-13",
         "tag": "policy"
       },
       {
@@ -72,10 +125,10 @@
         "tag": "market"
       },
       {
-        "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - LIFE 生活網",
-        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQV2FqbWM0ZnpONHkwNms3d3c4SWJMblRqdHBFWU5CMWluX05nVTg0TnozcjRKX2trbjk5N3lnWE5ScXlDYUFvay1ndExrSTZLZC0zY1M0MHdLd01MUnZ5WHAzNl9idE90R3pEZnprWXdTMTNCMWZmMzdBeVZCMHptVl9vMmttYk5tQUhqOTc2S0R4dFpSTFRtODhyYWFSRDhfRFRONGN6MHQwbW5IaVJVdW5XVDhoUnk2UUltSjlKSW1VNDJCSnhJemNYYzVZRFlOd1J4UkVnUjZCcDNGNTBtNHhYSmI1M1ktelhSUlJUd3ZXOU1Dc2ZyREhjTE1JdldXUDhDSi10Vk12NXNqbGpvRHdvMEhRTWtqenZuT1JJU3pRaUJFV2NJMmtEWG03ZUR4QUF4RXIwYTNINmpaX0dOa3ZnOXQzcEZ2WXNWNzJ4bmpvSVUzbG4wdEFHVWllSzFnNUFiNg?oc=5",
-        "source": "LIFE 生活網",
-        "date": "2026-12-13",
+        "title": "大陸新增台灣釋迦果園輸陸名單 農業部：未接獲通知 - 中時新聞網",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNG00Y0gwZWE5bHJPbl9FVy1GbjhZZDdZRmc2NVZPN3NNOGYwVF9tR1FrRm1TUUtPY3JTSDg1YmRBc1AtMVp2Mmc1WUNsNVppU0FJeExKeVRNT1k3RkhJMERGUkNuYVhnX21pRm5R?oc=5",
+        "source": "中時新聞網",
+        "date": "2026-12-02",
         "tag": "policy"
       }
     ],
@@ -104,13 +157,6 @@
         "source": "華視新聞網",
         "date": "2026-12-13",
         "tag": "price"
-      },
-      {
-        "title": "蛋價52元逼蛋荒高點 賣場祭出限購令 - 鏡週刊Mirror Media",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBId2l5T3F3UndobzVaZEhFblFLaFFFRGZnQ1prX1YzRTlwNDNheVFSU2dyMDdMMWVKNmdUQzhGaWxnaVVHT2hVYy00aEZzeTNlRktfODV2dXkxM1Bl?oc=5",
-        "source": "鏡週刊Mirror Media",
-        "date": "2026-12-13",
-        "tag": "market"
       },
       {
         "title": "高麗菜崩盤！產地價一顆5元菜農收入慘不忍睹∣官方網站新聞詳情∣花蓮新聞快報地方社區生活訊息大小事一手掌握 - 今日花蓮NEWS",
@@ -163,6 +209,14 @@
     "玉米": [],
     "南瓜": [],
     "苦瓜": [],
-    "蔥": []
+    "蔥": [
+      {
+        "title": "從高產到穩產 臺灣青蔥的韌性之路 - 農傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SRU1zdUZ1b1VadXh4NFNUZHBnM2xlYVZIZXF6aHZnbnJDdGdqNXJPajFUQ3FTd2lfYi1ScGFzWXdDZGluMkxSSWxJNXA4VllERl9rRHBR?oc=5",
+        "source": "農傳媒",
+        "date": "2026-12-16",
+        "tag": "market"
+      }
+    ]
   }
 }
