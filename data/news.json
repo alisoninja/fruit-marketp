@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:20:20.004Z",
+  "updatedAt": "2026-12-24T21:00:38.982Z",
   "news": {
     "鳳梨": [
       {
@@ -41,7 +41,15 @@
         "tag": "market"
       }
     ],
-    "香蕉": [],
+    "香蕉": [
+      {
+        "title": "高雄香蕉價格回穩！高市農業局籲民眾多吃在地好蕉挺農友 - 三立新聞",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TdFVFUFFIZHI1SE85eHhvZ2wxTVRTVk1GUGdFRTJQN1F2elk2MGpuVVBXQ3NVM0pSY0ZraVU2VHZQUXBnM2lWU9IBTEFVX3lxTE1HY01ZSTBaN3FiSnJ5b0IweXhjMDUzSHNhZDMzMGRLOWlYMUt1anlNX0U1bE1QdUZkS1FESXBRREpZS2hPbjVocHpmVng?oc=5",
+        "source": "三立新聞",
+        "date": "2026-12-21",
+        "tag": "price"
+      }
+    ],
     "木瓜": [],
     "葡萄": [
       {
@@ -76,6 +84,13 @@
         "source": "工商時報",
         "date": "2026-12-10",
         "tag": "market"
+      },
+      {
+        "title": "雲林柳丁外銷大突破！ 睽違10多年再登新加坡超市貨架 - 自由時報",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kdEdGUzBQS1hQWXNETDJ3OWVONFhYdFZpSm9LWnJ3NzRpUGVnOW4tTmpMVG5mTnVFT0RQZk5xendwbnZtbUdDXzBNSzY2ZnRuLUpGTG9NMmxKZDRDUmItVWtGS3dRMEXSAWxBVV95cUxNMlY1UlNtdTc1NUJTeS1xa3hVQ2J4TlpSN3JUbVNZMURzZGQybzZNM1BiN2stYjFKTGdreDR2ak13SmZGN0VkSXI3bE1fMmlYYmw0cU1mQWkwTDJaRUp2WHk3QXR2YXlzLU5UU0Q?oc=5",
+        "source": "自由時報",
+        "date": "2026-12-11",
+        "tag": "market"
       }
     ],
     "文旦": [
@@ -103,18 +118,18 @@
         "tag": "policy"
       },
       {
-        "title": "中國選後增台灣釋迦輸入名單 綠盼勿再政治封殺、養套殺 - UDN",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4QkgycFlQb2c4WmE1bXFxc2ZaNEJmWkIyaU1uUXNDa3RQN3VfQ0NPX3B1SmxraHc3OTFjc1RtcmtvUnZyd3Q4Ym5DbWJaalA20gFWQVVfeXFMTmEtSXVCVG01Qm5zYkpBSF9XVlRZOWk0NlJybjVzWVVkQ3hxUmtWdk81OC13bjNiajJLWWVjYVYyTFJYQ0x6bFFITi1ZWnpzRnZ4bHB5NXc?oc=5",
-        "source": "UDN",
-        "date": "2026-12-02",
-        "tag": "market"
-      },
-      {
         "title": "台東鳳梨釋迦收購價跌破40元，網購一斤75元怎麼算？挑選、保存與6種吃法 - LIFE 生活網",
         "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQV2FqbWM0ZnpONHkwNms3d3c4SWJMblRqdHBFWU5CMWluX05nVTg0TnozcjRKX2trbjk5N3lnWE5ScXlDYUFvay1ndExrSTZLZC0zY1M0MHdLd01MUnZ5WHAzNl9idE90R3pEZnprWXdTMTNCMWZmMzdBeVZCMHptVl9vMmttYk5tQUhqOTc2S0R4dFpSTFRtODhyYWFSRDhfRFRONGN6MHQwbW5IaVJVdW5XVDhoUnk2UUltSjlKSW1VNDJCSnhJemNYYzVZRFlOd1J4UkVnUjZCcDNGNTBtNHhYSmI1M1ktelhSUlJUd3ZXOU1Dc2ZyREhjTE1JdldXUDhDSi10Vk12NXNqbGpvRHdvMEhRTWtqenZuT1JJU3pRaUJFV2NJMmtEWG03ZUR4QUF4RXIwYTNINmpaX0dOa3ZnOXQzcEZ2WXNWNzJ4bmpvSVUzbG4wdEFHVWllSzFnNUFiNg?oc=5",
         "source": "LIFE 生活網",
         "date": "2026-12-13",
         "tag": "policy"
+      },
+      {
+        "title": "中國選後增台灣釋迦輸入名單 綠盼勿再政治封殺、養套殺 - UDN",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4QkgycFlQb2c4WmE1bXFxc2ZaNEJmWkIyaU1uUXNDa3RQN3VfQ0NPX3B1SmxraHc3OTFjc1RtcmtvUnZyd3Q4Ym5DbWJaalA20gFWQVVfeXFMTmEtSXVCVG01Qm5zYkpBSF9XVlRZOWk0NlJybjVzWVVkQ3hxUmtWdk81OC13bjNiajJLWWVjYVYyTFJYQ0x6bFFITi1ZWnpzRnZ4bHB5NXc?oc=5",
+        "source": "UDN",
+        "date": "2026-12-02",
+        "tag": "market"
       }
     ],
     "龍眼": [],
