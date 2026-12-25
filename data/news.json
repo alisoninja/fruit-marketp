@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:33:44.978Z",
+  "updatedAt": "2026-12-25T19:08:28.803Z",
   "news": {
     "鳳梨": [
       {
@@ -7,13 +7,6 @@
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mYlQ2WUZmWjd3XzdoRU5QY2pOTWozX2VyOEZoU3JFbl9NS3IyTmdVb200VTdRdEI5bWtVLTBHQTlUVkNkTTQwZmZBRQ?oc=5",
         "source": "三立新聞",
         "date": "2026-12-17",
-        "tag": "market"
-      },
-      {
-        "title": "金鑽鳳梨登上國際連鎖比薩品牌 大嘴從截切水果做到年加工4800噸蔬果 - PChome Online 新聞",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORUFnbkFTQVJSYnljWDhqYnpRczl5eXlNb3VKbl9BVS1nU3kzMExHQk5IdzV2V3ctY0ItRk1HM0lHVk5LUXdJT1RZeWgxbG5BQVRhMmhRWHlxSUlPYkJlXzZ4UjFBeGp1SURzLUtOTGw5VWhLSl9EZ0ctQXc2Q1hLSXhNRjdaclE?oc=5",
-        "source": "PChome Online 新聞",
-        "date": "2026-12-16",
         "tag": "market"
       },
       {
@@ -29,6 +22,13 @@
         "source": "鏡週刊Mirror Media",
         "date": "2026-12-16",
         "tag": "price"
+      },
+      {
+        "title": "選後賀禮？中國新增40家台東釋迦註冊 農業部籲回歸兩岸檢疫平台諮商 - 知新聞",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3a09Kb1dKNS05V0ZCR2tjZFFhbFF0c3AyanhIaXIyUXhfckYyVmZBaDFEQlRyZlExS1hFcHpkemctQjFoaVhmMllIQkgtdWdPb2tFRk9oNXNVWVlOallVUHM5WnNuZTV2WFJoQ1JIZw?oc=5",
+        "source": "知新聞",
+        "date": "2026-12-02",
+        "tag": "policy"
       }
     ],
     "芒果": [],
@@ -142,6 +142,13 @@
         "source": "Cosmopolitan",
         "date": "2026-12-09",
         "tag": "market"
+      },
+      {
+        "title": "高麗菜價跌！菜農開放自採1顆20元千人半小時掃光- 綜合 - 華視新聞網",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05RE1qRWFpb3BNWTkxZ2w1OWZuV3c4Sm1uOUdtM0lMdVRrWlVsZkM0ekRvMXlYeEZsQ2dWSVk2LWVYZnNGa0V3blpDa0owSUdHanlWYmZCVlhZTGNLb1A4b29FSmUza0IxdkRuVHo3ano?oc=5",
+        "source": "華視新聞網",
+        "date": "2026-12-13",
+        "tag": "price"
       },
       {
         "title": "蛋價連漲創今年新高恐再漲？農業部回應了 - 鏡週刊Mirror Media",
