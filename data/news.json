@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:58:33.257Z",
+  "updatedAt": "2026-12-25T04:20:50.244Z",
   "news": {
     "鳳梨": [
       {
@@ -24,11 +24,11 @@
         "tag": "policy"
       },
       {
-        "title": "獨家》雞蛋批發價春節前不變！全聯缺蛋可能原因曝光 - 自由時報",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43U0Q4VXNQQnFsVHRrbjRjVXZ2NHU5b2xmelBhOG1TR0F2ME1PYkxtUFRYcDhRUTJRRGM0dTFIZ3FKRGhVMjN1blRXTWdpQ241enFSY1JKcW5LMUtJUGhRamRmSzXSAWpBVV95cUxQaVpqTlEzUEdYVDlyeUNkMUNYUTlJajZ2VVlyamEtRkxiV21qc0dyVzV3R3J3a2g5NEsyX05zQXdsazlYSjZacnZhakoxQTc3VzdqdmhHS0Q4aEFFZ2lKX2dEQXBkcm9hRDVn?oc=5",
-        "source": "自由時報",
-        "date": "2026-12-17",
-        "tag": "market"
+        "title": "蛋荒重演？蛋價漲３成 過年前這共識拍板 - 鏡週刊Mirror Media",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJcGhlRlBHa0M5OVNtUWZhNmVwQ253dXYwUXRWYW9QTWlkb2tNc3I2VDFld2NvMHBMUlR3QWp4cy1hUzl4dXJGOFhBajlzZ0pMdjhNMVA5dWt1QUFn?oc=5",
+        "source": "鏡週刊Mirror Media",
+        "date": "2026-12-16",
+        "tag": "price"
       }
     ],
     "芒果": [],
@@ -41,15 +41,7 @@
         "tag": "market"
       }
     ],
-    "香蕉": [
-      {
-        "title": "高雄香蕉價格回穩！高市農業局籲民眾多吃在地好蕉挺農友 - 三立新聞",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TdFVFUFFIZHI1SE85eHhvZ2wxTVRTVk1GUGdFRTJQN1F2elk2MGpuVVBXQ3NVM0pSY0ZraVU2VHZQUXBnM2lWU9IBTEFVX3lxTE1HY01ZSTBaN3FiSnJ5b0IweXhjMDUzSHNhZDMzMGRLOWlYMUt1anlNX0U1bE1QdUZkS1FESXBRREpZS2hPbjVocHpmVng?oc=5",
-        "source": "三立新聞",
-        "date": "2026-12-21",
-        "tag": "price"
-      }
-    ],
+    "香蕉": [],
     "木瓜": [],
     "葡萄": [
       {
@@ -104,17 +96,17 @@
     ],
     "釋迦": [
       {
-        "title": "蛋價停漲！批發價維持52元 農業部：明年1月中旬後可望回穩 - 知新聞",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NSTR1WEV5bWZ0RmNDRnA4Vmx5cFJmUE16cnc2Umc1LWhnLXNqLWJqVS1PZERxRHRBRDl6NC1LTDhYdVo4U3JqN05sbW1tNGV6anBiNHR3UWRnV0pqaVdXVzRBVHQtNXFLWlBDWUNYNA?oc=5",
-        "source": "知新聞",
-        "date": "2026-12-13",
-        "tag": "policy"
-      },
-      {
         "title": "大陸新增台灣釋迦果園輸陸名單 農業部：未接獲通知 - 中時新聞網",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNG00Y0gwZWE5bHJPbl9FVy1GbjhZZDdZRmc2NVZPN3NNOGYwVF9tR1FrRm1TUUtPY3JTSDg1YmRBc1AtMVp2Mmc1WUNsNVppU0FJeExKeVRNT1k3RkhJMERGUkNuYVhnX21pRm5R?oc=5",
         "source": "中時新聞網",
         "date": "2026-12-02",
+        "tag": "policy"
+      },
+      {
+        "title": "蛋價停漲！批發價維持52元 農業部：明年1月中旬後可望回穩 - 知新聞",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NSTR1WEV5bWZ0RmNDRnA4Vmx5cFJmUE16cnc2Umc1LWhnLXNqLWJqVS1PZERxRHRBRDl6NC1LTDhYdVo4U3JqN05sbW1tNGV6anBiNHR3UWRnV0pqaVdXVzRBVHQtNXFLWlBDWUNYNA?oc=5",
+        "source": "知新聞",
+        "date": "2026-12-13",
         "tag": "policy"
       },
       {
@@ -149,20 +141,6 @@
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb1R5VjZramdhSWFLVE5jMWFiSzFCbVZwTGZ3Q250ZVZMOGR3TWxyYlYwMXNZRUl4NVFyUTFCelRmR3JySEhFQm9maEEyc3FtV1dZUHRFcC1mdGR1SF9TQ0o1MFBaSVZtVVNoR2hOYUVMTjNMeUk2VVhmNjFyVTVmZ0Q2bTdLcEU?oc=5",
         "source": "Cosmopolitan",
         "date": "2026-12-09",
-        "tag": "market"
-      },
-      {
-        "title": "高麗菜價跌！菜農開放自採1顆20元千人半小時掃光- 綜合 - 華視新聞網",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05RE1qRWFpb3BNWTkxZ2w1OWZuV3c4Sm1uOUdtM0lMdVRrWlVsZkM0ekRvMXlYeEZsQ2dWSVk2LWVYZnNGa0V3blpDa0owSUdHanlWYmZCVlhZTGNLb1A4b29FSmUza0IxdkRuVHo3ano?oc=5",
-        "source": "華視新聞網",
-        "date": "2026-12-13",
-        "tag": "price"
-      },
-      {
-        "title": "高麗菜崩盤！產地價一顆5元菜農收入慘不忍睹∣官方網站新聞詳情∣花蓮新聞快報地方社區生活訊息大小事一手掌握 - 今日花蓮NEWS",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05RG02Y0l4QURWUHBfaXZNVVJmRzNwYU1RbGQwOGZRX29JY2JYdzNNRlFzYS0tSDNmb24wVGp6ei1XYm9nR254WUtLVFExbEROd3A3NUk4RHhPdw?oc=5",
-        "source": "今日花蓮NEWS",
-        "date": "2025-03-07",
         "tag": "market"
       }
     ],
